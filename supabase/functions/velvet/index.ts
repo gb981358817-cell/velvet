@@ -6,10 +6,16 @@
 // - delete_me:  cliente exclui a própria conta (LGPD)
 //
 // Segredos (Edge Functions > Secrets): MP_ACCESS_TOKEN, SITE_URL
+// "Verify JWT" pode ficar desligado: a função confere o login de quem chama.
 import { createClient } from 'npm:@supabase/supabase-js@2';
 
 const URL_ = Deno.env.get('SUPABASE_URL')!;
-const SERVICE = Deno.env.get('SUPABASE_SERVICE_ROLE_KEY')!;
+function serviceKey(): string {
+  const legacy = Deno.env.get('SUPABASE_SERVICE_ROLE_KEY');
+  if (legacy) return legacy;
+  try { const j = JSON.parse(Deno.env.get('SUPABASE_SECRET_KEYS') || '{}'); return String(j.default || Object.values(j)[0] || ''); } catch { return ''; }
+}
+const SERVICE = serviceKey();
 const MP = Deno.env.get('MP_ACCESS_TOKEN') || '';
 const SITE = Deno.env.get('SITE_URL') || 'https://gb981358817-cell.github.io/velvet/';
 const admin = createClient(URL_, SERVICE, { auth: { persistSession: false } });

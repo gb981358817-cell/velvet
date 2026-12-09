@@ -5,7 +5,12 @@
 // Esta função precisa estar com "Verify JWT" DESLIGADO.
 import { createClient } from 'npm:@supabase/supabase-js@2';
 
-const admin = createClient(Deno.env.get('SUPABASE_URL')!, Deno.env.get('SUPABASE_SERVICE_ROLE_KEY')!, { auth: { persistSession: false } });
+function serviceKey(): string {
+  const legacy = Deno.env.get('SUPABASE_SERVICE_ROLE_KEY');
+  if (legacy) return legacy;
+  try { const j = JSON.parse(Deno.env.get('SUPABASE_SECRET_KEYS') || '{}'); return String(j.default || Object.values(j)[0] || ''); } catch { return ''; }
+}
+const admin = createClient(Deno.env.get('SUPABASE_URL')!, serviceKey(), { auth: { persistSession: false } });
 const MP = Deno.env.get('MP_ACCESS_TOKEN') || '';
 const SECRET = Deno.env.get('MP_WEBHOOK_SECRET') || '';
 
