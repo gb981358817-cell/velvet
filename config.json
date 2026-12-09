@@ -1,2 +1,14 @@
-{"supabase": {"url": "", "anonKey": ""},
- "legal": {"razao": "Guilherme Borges", "doc": "525.596.628-25", "email": "guiga.bor@hotmail.com", "whats": "11 98135-8817", "endereco": "", "cidade": "São Paulo/SP"}}
+{
+ "supabase": {
+  "url": "https://mbpyxvyknwwcuzrqshbt.supabase.co",
+  "anonKey": "sb_publishable_9iqdZWdeqbhlbOh8zGmBtw_Wg7QEPNF"
+ },
+ "legal": {
+  "razao": "Guilherme Borges",
+  "doc": "525.596.628-25",
+  "email": "guiga.bor@hotmail.com",
+  "whats": "11 98135-8817",
+  "endereco": "",
+  "cidade": "São Paulo/SP"
+ }
+}
