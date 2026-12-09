@@ -3,17 +3,27 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'sha256-f9ofXaPlV0Fc+oGAXPEO3WTlFqh7nYKT2LW6ipGMkko=' 'sha256-51+mZ503n95RtRbHmiFmLe5NkexCwAh88VYZB7NfIj8='; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob: https://*.supabase.co; font-src 'self'; connect-src 'self' https://*.supabase.co wss://*.supabase.co; object-src 'none'; base-uri 'self'; form-action 'self'; frame-src 'none'; worker-src 'self' blob:">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="description" content="Velvet: agenda, retorno de clientes e comunidade para lash designers, designers de sobrancelha e nail designers. Teste 7 dias grátis.">
 <title>Velvet: agenda e clientes</title>
-<meta name="claude:search" content="Aplicativo de agenda e gestão de clientes para profissionais de beleza, como designers de cílios, manicures e sobrancelhas. Tem painel master para criar contas, painel da profissional com radar de retorno, agenda, ficha de clientes, mensagens prontas para WhatsApp, produtos e uma vitrine estilo Instagram com fotos postadas pelas clientes. Lembra um sistema de salão com página pública de agendamento.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Figtree:wght@400;500;600;700;800&family=Parisienne&display=swap" rel="stylesheet">
+<style>
+@font-face{font-family:Fraunces;font-style:normal;font-weight:100 900;font-display:swap;src:url(fonts/fraunces-latin-wght-normal.woff2) format("woff2")}
+@font-face{font-family:Fraunces;font-style:italic;font-weight:100 900;font-display:swap;src:url(fonts/fraunces-latin-wght-italic.woff2) format("woff2")}
+@font-face{font-family:Figtree;font-style:normal;font-weight:400;font-display:swap;src:url(fonts/figtree-latin-400-normal.woff2) format("woff2")}
+@font-face{font-family:Figtree;font-style:normal;font-weight:500;font-display:swap;src:url(fonts/figtree-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:Figtree;font-style:normal;font-weight:600;font-display:swap;src:url(fonts/figtree-latin-600-normal.woff2) format("woff2")}
+@font-face{font-family:Figtree;font-style:normal;font-weight:700;font-display:swap;src:url(fonts/figtree-latin-700-normal.woff2) format("woff2")}
+@font-face{font-family:Figtree;font-style:normal;font-weight:800;font-display:swap;src:url(fonts/figtree-latin-800-normal.woff2) format("woff2")}
+@font-face{font-family:Parisienne;font-style:normal;font-weight:400;font-display:swap;src:url(fonts/parisienne-latin-400-normal.woff2) format("woff2")}
+</style>
 <style>
 /* VOICE: menina rica moderna — delicada, confiante, aspiracional, nunca infantil.
    IDEA: um estojo de maquiagem de luxo: fundo branco porcelana, rosa chiclete suave e fecho dourado.
    PICTURE: celular de moldura ouro rosé que se endireita no scroll, cercado de notificações e brilhos dourados.
    COLOUR+TYPE: branco dominante, rosa #e5508a em ação, dourado #c29a45 em logo, linhas e brilhos; Playfair Display nos títulos, Parisienne na assinatura, Figtree no texto.
    LAYOUT: capítulos que se revelam ao rolar; no celular cada recurso vira um cartão com sua própria tela. */
-:root{color-scheme:light dark;--bg:light-dark(#ffffff,#170d12);--ink:light-dark(#4a2335,#f9e9f0);--mut:light-dark(#a07a8a,#c9a7b5);--card:light-dark(#ffffff,#22141b);--card2:light-dark(rgba(255,255,255,.8),rgba(34,20,27,.75));--line:light-dark(#f8e1ea,#3b2530);--brand:light-dark(#e5508a,#ff9cc2);--brand2:light-dark(#c94377,#ffb8d2);--gold:light-dark(#c29a45,#e6c77f);--wine:#4a2335;--onb:#fff;--soft:light-dark(#fff1f6,#33192a);--stage:light-dark(#ffffff,#1d0f17);--ok:light-dark(#2f8a6a,#6fd8b0);--okbg:light-dark(#e3f6ee,#12291f);--warn:light-dark(#b0742a,#f2c46d);--warnbg:light-dark(#fdf2df,#2e2412);--bad:light-dark(#d14563,#ff8a9b);--badbg:light-dark(#ffe8ee,#36151c);--sh:0 1px 2px rgba(229,80,138,.06),0 18px 40px -18px rgba(229,80,138,.25);--sh2:0 30px 80px -30px rgba(201,67,119,.4);--ease:cubic-bezier(.2,.8,.2,1);--sy:0;--rg:linear-gradient(135deg,#ffaccd,#f06b9f 55%,#e5508a);--gg:linear-gradient(135deg,#f3e0a8,#c29a45 45%,#e9cf8a 70%,#b8893a)}
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#170d12);--ink:light-dark(#4a2335,#f9e9f0);--mut:light-dark(#8c5f72,#c9a7b5);--card:light-dark(#ffffff,#22141b);--card2:light-dark(rgba(255,255,255,.8),rgba(34,20,27,.75));--line:light-dark(#f8e1ea,#3b2530);--brand:light-dark(#c93a74,#ff9cc2);--brand2:light-dark(#b02f63,#ffb8d2);--gold:light-dark(#c29a45,#e6c77f);--wine:#4a2335;--onb:#fff;--soft:light-dark(#fff1f6,#33192a);--stage:light-dark(#ffffff,#1d0f17);--ok:light-dark(#22694f,#6fd8b0);--okbg:light-dark(#e3f6ee,#12291f);--warn:light-dark(#8a5a1c,#f2c46d);--warnbg:light-dark(#fdf2df,#2e2412);--bad:light-dark(#b02f4d,#ff8a9b);--badbg:light-dark(#ffe8ee,#36151c);--sh:0 1px 2px rgba(229,80,138,.06),0 18px 40px -18px rgba(229,80,138,.25);--sh2:0 30px 80px -30px rgba(201,67,119,.4);--ease:cubic-bezier(.2,.8,.2,1);--sy:0;--rg:linear-gradient(135deg,#cf3d79,#c93a74 55%,#b02f63);--goldt:light-dark(#8f6a2a,#e6c77f);--gg:linear-gradient(135deg,#f3e0a8,#c29a45 45%,#e9cf8a 70%,#b8893a)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}html{scroll-behavior:smooth}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Figtree,system-ui,sans-serif;overflow-x:clip;-webkit-font-smoothing:antialiased}
@@ -64,7 +74,7 @@ textarea{min-height:110px;resize:vertical}label{display:block;font-weight:600;fo
 .ln h1 em,.ln h2 em{font-style:italic;font-weight:400;color:var(--brand)}
 .wrap{max-width:1200px;margin:0 auto;padding-inline:max(5vw,20px)}
 .lab{display:inline-flex;align-items:center;gap:10px;font:700 12px/1 Figtree,sans-serif;letter-spacing:.14em;text-transform:uppercase;color:var(--brand)}
-.lab b{font-family:Fraunces,serif;font-style:italic;font-weight:500;font-size:15px;letter-spacing:0;text-transform:none;color:var(--gold)}
+.lab b{font-family:Fraunces,serif;font-style:italic;font-weight:500;font-size:15px;letter-spacing:0;text-transform:none;color:var(--goldt)}
 
 /* faixa de fundadoras */
 .ann{position:relative;z-index:51;background:var(--wine);color:#fbe7ef;font-size:14px;text-align:center;padding:10px 16px;display:flex;justify-content:center;gap:10px;flex-wrap:wrap;align-items:center}
@@ -180,7 +190,7 @@ textarea{min-height:110px;resize:vertical}label{display:block;font-weight:600;fo
 .bx{position:relative;border-radius:28px;padding:26px;background:var(--card);box-shadow:0 0 0 1px var(--line);overflow:hidden;transition:box-shadow .3s,transform .4s var(--ease)}
 .bx:hover{transform:translateY(-4px);box-shadow:0 0 0 1px color-mix(in srgb,var(--brand) 40%,var(--line)),0 30px 50px -30px rgba(229,80,138,.4)}
 .bx h3{font-size:clamp(22px,2.2vw,28px);line-height:1.1;margin:0 0 8px}.bx p{margin:0;color:var(--mut);font-size:15.5px;max-width:38ch}
-.bx .tag{display:inline-block;font:700 11.5px Figtree,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--gold);margin-bottom:14px}
+.bx .tag{display:inline-block;font:700 11.5px Figtree,sans-serif;letter-spacing:.12em;text-transform:uppercase;color:var(--goldt);margin-bottom:14px}
 .b-radar{grid-column:span 4;grid-row:span 2;align-content:center;background:var(--blush,#fde9f0);display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px;align-items:center}
 .b-radar .card2{background:var(--card);border-radius:22px;padding:18px;box-shadow:0 20px 40px -24px rgba(74,35,53,.4)}
 .b-radar .big{font:500 clamp(40px,4.4vw,58px)/1 Fraunces,serif;letter-spacing:-.03em;color:var(--brand);margin:6px 0 12px}
@@ -199,7 +209,7 @@ textarea{min-height:110px;resize:vertical}label{display:block;font-weight:600;fo
 .mason figure{margin:0;position:relative;border-radius:22px;overflow:hidden;background:var(--soft)}.mason figure:nth-child(3n+2){transform:translateY(36px)}.mason{padding-bottom:36px}
 .mason img{width:100%;aspect-ratio:4/5;object-fit:cover;display:block;transition:transform .8s var(--ease)}.mason figure:hover img{transform:scale(1.05)}
 .mason figcaption{position:absolute;left:8px;right:8px;bottom:8px;padding:8px 10px;border-radius:14px;background:rgba(255,255,255,.94);color:#4a2335;font-size:12.5px;line-height:1.3;display:flex;justify-content:space-between;gap:6px}.mason figcaption b{color:#e0245e;white-space:nowrap}
-.glow2 ol{list-style:none;padding:0;margin:28px 0 0;counter-reset:g}.glow2 li{counter-increment:g;display:flex;gap:16px;padding:14px 0;border-top:1px solid var(--line);font-size:16.5px}.glow2 li:before{content:counter(g,decimal-leading-zero);font:italic 500 18px Fraunces,serif;color:var(--gold);min-width:26px}
+.glow2 ol{list-style:none;padding:0;margin:28px 0 0;counter-reset:g}.glow2 li{counter-increment:g;display:flex;gap:16px;padding:14px 0;border-top:1px solid var(--line);font-size:16.5px}.glow2 li:before{content:counter(g,decimal-leading-zero);font:italic 500 18px Fraunces,serif;color:var(--goldt);min-width:26px}
 @media(max-width:860px){.glow2{grid-template-columns:1fr}}@media(max-width:560px){.plan .amt{font-size:56px}.mason{grid-template-columns:1fr 1fr}.mason figure:nth-child(3n+2){transform:none}.mason figure:nth-child(even){transform:translateY(28px)}.mason figcaption{font-size:12px}}
 
 /* telas reais */
@@ -239,7 +249,17 @@ textarea{min-height:110px;resize:vertical}label{display:block;font-weight:600;fo
 .foot{padding:40px max(5vw,20px);color:var(--mut);font-size:14px;display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap;border-top:1px solid var(--line);max-width:1200px;margin:0 auto}
 .foot .brand{font:400 34px Parisienne,cursive;display:flex;gap:6px;align-items:center}
 
-.eyeb{font:400 30px/1 Parisienne,cursive;color:var(--gold);margin-bottom:12px;display:inline-flex;align-items:center;gap:8px}
+.eyeb{font:400 30px/1 Parisienne,cursive;color:var(--goldt);margin-bottom:12px;display:inline-flex;align-items:center;gap:8px}
+
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:fixed;left:12px;top:-60px;z-index:100;padding:10px 16px;border-radius:12px;border:0;background:var(--wine);color:#fff;font:600 15px Figtree,sans-serif;cursor:pointer}.skip:focus{top:12px}
+#conteudo:focus{outline:none}
+.ck{display:flex;gap:10px;align-items:flex-start;margin:14px 0 0;font-size:14px;line-height:1.45;font-weight:500;color:var(--ink)}.ck input{width:20px;height:20px;min-height:20px;flex:none;margin:1px 0 0;accent-color:var(--brand)}.ck a{color:var(--brand)}
+.legal{max-width:780px;padding-block:40px 70px}.legal h1{font-size:clamp(36px,5vw,56px);margin:12px 0 22px}.legal h2{font-size:24px;margin:34px 0 10px}.legal p,.legal li{font-size:16.5px;line-height:1.7;color:var(--ink)}.legal ul{padding-left:20px}.legal li{margin:6px 0}.legal a{color:var(--brand)}
+.legalnav{display:flex;gap:10px;flex-wrap:wrap;margin-top:40px;padding-top:24px;border-top:1px solid var(--line)}.legalnav a{padding:10px 16px;border-radius:99px;background:var(--soft);color:var(--ink);text-decoration:none;font-weight:600;font-size:14.5px}
+.lfoot{align-items:flex-start}.flinks{display:flex;gap:6px 18px;flex-wrap:wrap}.flinks a,.lfoot a{color:var(--ink);font-weight:500}.flinks a{padding:6px 0}
+.ckbar{position:fixed;left:12px;bottom:12px;z-index:45;max-width:min(440px,calc(100% - 24px));display:flex;gap:12px;align-items:center;padding:12px 12px 12px 16px;border-radius:18px;background:var(--card);box-shadow:0 0 0 1px var(--line),0 20px 40px -20px rgba(74,35,53,.45);font-size:13.5px;line-height:1.45}.ckbar p{margin:0}.ckbar .btn{flex:none;white-space:nowrap}.ckbar a{color:var(--brand)}
+@media(max-width:860px){.ckbar{bottom:88px}}
 /* barra fixa no celular */
 .mcta{position:fixed;left:12px;right:12px;bottom:12px;z-index:40;display:none;align-items:center;gap:12px;padding:10px 10px 10px 18px;border-radius:22px;background:var(--wine);color:#fff;box-shadow:0 20px 40px -14px rgba(43,18,32,.6);transform:translateY(140%);transition:transform .5s var(--ease)}
 .mcta div{flex:1;font-size:13px;line-height:1.3;color:#f2cfdc}.mcta div b{display:block;color:#fff;font-size:15px}
@@ -327,6 +347,8 @@ textarea{min-height:110px;resize:vertical}label{display:block;font-weight:600;fo
 
 <div id="modal"></div><div id="toast" role="status"></div>
 
+<script src="vendor/supabase.js"></script>
+<script>window.VELVET={"url": "", "key": ""};window.VELVET_LEGAL={};</script>
 <script>
 {
 /* ---------- utilidades ---------- */
@@ -338,7 +360,7 @@ const pd=s=>{const[a,b,c]=String(s).split('-').map(Number);return new Date(a,(b|
 const addD=(s,n)=>{const d=pd(s);d.setDate(d.getDate()+n);return ymd(d)};
 const diffD=(a,b)=>Math.round((pd(b)-pd(a))/864e5);
 const TODAY=()=>ymd(new Date());
-const money=v=>'R$ '+Number(v||0).toLocaleString('pt-BR',{maximumFractionDigits:2});
+const money=v=>{const n=Number(v||0);return 'R$ '+n.toLocaleString('pt-BR',{minimumFractionDigits:Number.isInteger(n)?0:2,maximumFractionDigits:2})};
 const rid=()=>Math.random().toString(36).slice(2,9)+Date.now().toString(36).slice(-5);
 const toMin=t=>{const[h,m]=String(t||'0:0').split(':').map(Number);return h*60+(m||0)};
 const fromMin=m=>pad(Math.floor(m/60))+':'+pad(m%60);
@@ -418,19 +440,66 @@ const MT={
 };
 
 /* ---------- dados ---------- */
-const COLS=['accounts','salons','clients','appts','posts','msgs','sales','comments','payments','leads'];
+const COLS=['accounts','salons','clients','appts','posts','msgs','sales','comments','payments','leads','privs','charges'];
 const S={};COLS.forEach(c=>S[c]={});
 let db=null,assets=null,isOwner=false,mode='loading',slow=false;
+let sb=null,sbUser=null,sbChan=null;const SBCFG=window.VELVET&&window.VELVET.url&&window.VELVET.key?window.VELVET:null;
 const clone=o=>JSON.parse(JSON.stringify(o));
-async function put(col,id,data){S[col][id]=data;render();if(db){try{await db.doc(col+'/'+id).set(data)}catch(e){console.error(e);toast('Não consegui salvar. Confira sua conexão.')}}}
+async function put(col,id,data){const had=!!S[col][id];S[col][id]=data;render();if(sb){try{await sbWrite(col,id,data,had)}catch(e){console.error(e);toast('Não consegui salvar. Confira sua conexão.')}return}if(db){try{await db.doc(col+'/'+id).set(data)}catch(e){console.error(e);toast('Não consegui salvar. Confira sua conexão.')}}}
 const patch=(col,id,p)=>put(col,id,{...S[col][id],...p});
-async function del(col,id){delete S[col][id];render();if(db){try{await db.doc(col+'/'+id).delete()}catch(e){toast('Não consegui excluir.')}}}
-const vals=(col,f)=>Object.entries(S[col]).map(([id,v])=>({...v,id})).filter(f||(()=>true));
+async function del(col,id){delete S[col][id];render();if(sb){const{error}=await sb.from('docs').delete().eq('col',col).eq('id',id);if(error)toast('Não consegui excluir.');return}if(db){try{await db.doc(col+'/'+id).delete()}catch(e){toast('Não consegui excluir.')}}}
+const vals=(col,f)=>Object.entries(S[col]||{}).map(([id,v])=>({...v,id})).filter(f||(()=>true));
+/* ---------- servidor (Supabase) ---------- */
+const PRIV=['phone','birthday','email'];
+async function sbWrite(col,id,data,had){
+ const d={...data};delete d.salt;delete d.hash;delete d.id;
+ if(col==='accounts'){const pv={};PRIV.forEach(k=>{if(k in d){pv[k]=d[k];delete d[k]}});if(Object.keys(pv).length&&sess&&id===sess.acc){const ph=!!S.privs[id];S.privs[id]={...(S.privs[id]||{}),...pv};await sbWrite('privs',id,S.privs[id],ph)}}
+ const salon_id=col==='salons'?id:(d.salonId||null);
+ const r=had?await sb.from('docs').update({data:d}).eq('col',col).eq('id',id):await sb.from('docs').insert({col,id,salon_id,data:d});
+ if(r.error)throw r.error}
+async function sbLoad(){const all={};COLS.forEach(c=>all[c]={});let from=0;
+ for(;;){const{data,error}=await sb.from('docs').select('col,id,data').range(from,from+999);if(error){console.error(error);break}data.forEach(r=>{if(all[r.col])all[r.col][r.id]=r.data});if(data.length<1000)break;from+=1000}
+ COLS.forEach(c=>S[c]=all[c])}
+function liveRender(){const a=document.activeElement;if(a&&a.matches('input,textarea,select')&&!a.closest('#modal')&&['cq','mq','mtxt'].includes(a.id))return;if(!$('#modal').innerHTML||!a||!a.closest('#modal'))render()}
+let lrT=null;const liveSoon=()=>{clearTimeout(lrT);lrT=setTimeout(liveRender,120)};
+function sbLive(){if(sbChan)sb.removeChannel(sbChan);sbChan=sb.channel('docs-'+Date.now()).on('postgres_changes',{event:'*',schema:'public',table:'docs'},ev=>{
+ if(ev.eventType==='DELETE'){const o=ev.old||{};if(S[o.col])delete S[o.col][o.id]}
+ else{const r=ev.new;if(r&&S[r.col]){const prev=S[r.col][r.id];S[r.col][r.id]=r.data;onDocChange(r.col,r.id,prev,r.data)}}
+ liveSoon()}).subscribe()}
+async function sbEnsureAcc(){const u=sbUser;if(!u)return;if(!S.accounts[u.id])await put('accounts',u.id,{name:(u.email||'').split('@')[0],createdAt:Date.now()});await sbLoad()}
+async function sbAfterLogin(user){sbUser=user;const as=sess&&sess.acc===user.id?sess.as:null;sess={acc:user.id,as};saveSess();await sbLoad();if(!S.accounts[user.id])await sbEnsureAcc();sbLive()}
+async function sbJoin(s){const m=me();if(!m||m.role!=='client')return;const r=await sb.rpc('join_salon',{sid:s.id,nm:m.name||'',ph:m.phone||'',em:sbUser?.email||'',bd:m.birthday||''});if(r.error)console.error(r.error);await sbLoad()}
+async function fn(action,body){try{const{data,error}=await sb.functions.invoke('velvet',{body:{action,...body}});if(error){let msg=error.message;try{const j=await error.context.json();msg=j.error||msg}catch(e){}return{error:msg}}return data||{}}catch(e){return{error:'Sem conexão com o servidor.'}}}
+function notify(msg){toast(msg);try{if('Notification' in window&&Notification.permission==='granted')new Notification('Velvet',{body:msg,icon:'img/lash1.jpg'})}catch(e){}
+ const t0=document.title;let n=0;const iv=setInterval(()=>{document.title=n++%2?t0:'💰 '+msg;if(n>8){clearInterval(iv);document.title=t0}},900)}
+function onDocChange(col,id,prev,next){
+ if(col==='charges'&&next&&next.status==='pago'&&(!prev||prev.status!=='pago')){const s=S.salons[next.salonId];notify(`Pagamento recebido: ${s?s.name:'loja'} · ${money(next.amount)} via ${next.methodPaid||'Mercado Pago'}`);if(UI.chId===id)setTimeout(()=>showCharge(id),150)}
+ else if(col==='charges'&&UI.chId===id)setTimeout(()=>showCharge(id),150);
+ if(col==='leads'&&!prev&&me()?.role==='master')notify(`Nova interessada: ${next.name||''} · ${next.salon||''}`)}
+const CHS={pendente:['Aguardando pagamento','warn'],pago:['Pago','ok'],recusado:['Recusado','bad'],cancelado:['Cancelado','bad']};
+function chargeRows(sid){return vals('charges',c=>c.salonId===sid).sort((a,b)=>(b.createdAt||0)-(a.createdAt||0)).slice(0,8).map(c=>{const[l,k]=CHS[c.status]||CHS.pendente;return `<div class="li"><div class="sp"><b>${money(c.amount)}</b> · ${c.method==='pix'?'Pix':'Cartão/link'} <span class="pill ${k}">${l}</span><div class="mut sm">${esc(new Date(c.createdAt||0).toLocaleString('pt-BR'))}${c.methodPaid?' · pago via '+esc(c.methodPaid):''}</div></div><button class="btn sm" data-act="chshow" data-id="${esc(c.id)}">Abrir</button></div>`}).join('')}
+function chargeModal(sid){UI.chId=null;const s={...S.salons[sid],id:sid},m=me(),mine=m&&m.role!=='master';const rows=chargeRows(sid);
+ openModal(`<h2>${mine?'Pagar assinatura':'Cobrar '+esc(s.name||'loja')}</h2><p class="mut">Plano mensal: <b>${money(s.price||29.9)}</b>. Quando o pagamento cair, a assinatura é renovada por 30 dias sozinha${mine?'':' e você recebe o aviso aqui'}.</p>
+ <div class="grid2" style="gap:10px"><button class="btn pri" data-act="charge" data-id="${esc(sid)}" data-v="pix">${ico('bag','s16')}Pix com QR Code</button><button class="btn" data-act="charge" data-id="${esc(sid)}" data-v="link">${ico('bag','s16')}Cartão de crédito</button></div>
+ ${rows?`<h3 style="margin:22px 0 8px">Cobranças</h3><div class="list">${rows}</div>`:''}<div class="row" style="margin-top:16px"><button class="btn ghost" data-act="close">Fechar</button></div>`)}
+function showCharge(id){const c=S.charges[id];if(!c)return;UI.chId=id;const s=S.salons[c.salonId]||{},[l,k]=CHS[c.status]||CHS.pendente,m=me(),mine=m&&m.role!=='master';
+ const txt=c.method==='pix'?`Oi ${esc(String(s.name||'').split(' ')[0])}! Segue o Pix da assinatura do Velvet (${money(c.amount)}). Copie o código abaixo e pague no app do seu banco:\n\n${c.qr||''}`:`Oi! Segue o link para pagar a assinatura do Velvet (${money(c.amount)}) com cartão ou Pix:\n${c.link||''}`;
+ openModal(`<div class="row"><h2 class="sp">${c.method==='pix'?'Pix':'Pagamento com cartão'}</h2><span class="pill ${k}">${l}</span></div><p class="mut">${esc(s.name||'')} · <b>${money(c.amount)}</b></p>
+ ${c.status==='pago'?`<div class="card" style="text-align:center;padding:26px"><div style="font-size:44px">✓</div><h3>Pagamento confirmado</h3><p class="mut">${esc(c.methodPaid||'')} · assinatura renovada por 30 dias.</p></div>`:
+ c.method==='pix'?`${c.qrB64?`<img alt="QR Code do Pix" src="data:image/png;base64,${esc(c.qrB64)}" style="display:block;width:min(260px,100%);margin:6px auto;border-radius:16px;background:#fff;padding:8px">`:''}<label for="pxc">Pix copia e cola</label><textarea id="pxc" readonly rows="3" style="font:13px ui-monospace,monospace">${esc(c.qr||'')}</textarea>
+  <div class="row" style="margin-top:10px;flex-wrap:wrap"><button class="btn pri" data-act="copytxt" data-v="${esc(c.qr||'')}">Copiar código</button>${!mine&&s.phone?`<a class="btn" target="_blank" rel="noopener" href="${esc(wa(s.phone,txt))}">Enviar no WhatsApp</a>`:''}</div>`
+ :`<p>Abra a página segura do Mercado Pago para pagar com cartão de crédito, débito ou Pix.</p><div class="row" style="flex-wrap:wrap"><a class="btn pri" target="_blank" rel="noopener" href="${esc(c.link||'#')}">Abrir página de pagamento</a><button class="btn" data-act="copytxt" data-v="${esc(c.link||'')}">Copiar link</button>${!mine&&s.phone?`<a class="btn" target="_blank" rel="noopener" href="${esc(wa(s.phone,txt))}">Enviar no WhatsApp</a>`:''}</div>`}
+ ${c.status==='pago'?'':`<p class="mut sm" style="margin-top:16px">Assim que o pagamento cair, esta tela muda sozinha para "Pago".</p><button class="btn ghost" data-act="chcheck" data-id="${esc(id)}">Já paguei, conferir agora</button>`}
+ <div class="row" style="margin-top:14px"><button class="btn ghost" data-act="chback" data-id="${esc(c.salonId)}">Voltar</button><button class="btn ghost" data-act="close">Fechar</button></div>`)}
+function subCard(s){const[l,k]=subInfo(s);const last=vals('payments',x=>x.salonId===s.id).sort((a,b)=>String(b.date).localeCompare(String(a.date)))[0];
+ return `<div class="card" id="cfg-sub" style="margin-top:14px"><div class="row"><h3 class="sp">Assinatura Velvet</h3><span class="pill ${k}">${esc(l)}</span></div><p class="mut sm">${money(s.price||29.9)}/mês${s.dueDate?' · próximo vencimento '+esc(fmtDate(s.dueDate)):''}${last?' · último pagamento '+esc(fmtDate(last.date))+' ('+esc(last.method||'')+')':''}</p><button class="btn pri" data-act="paysub" data-id="${esc(s.id)}">Pagar com Pix ou cartão</button></div>`}
+function subsCsv(){const rows=[['Loja','Situação','Valor','Vencimento','Último pagamento','Forma']];vals('salons',s=>!s.test).forEach(s=>{const lp=vals('payments',p=>p.salonId===s.id).sort((a,b)=>String(b.date).localeCompare(String(a.date)))[0];rows.push([s.name||'',subInfo(s)[0],String(s.price||0).replace('.',','),s.dueDate||'',lp?lp.date:'',lp?lp.method||'':''])});return rows.map(r=>r.map(x=>'"'+String(x).replace(/"/g,'""')+'"').join(';')).join('\n')}
+
 
 /* sessão (conveniência do navegador) */
 let sess=null;try{sess=JSON.parse(localStorage.getItem('volta.s')||'null')}catch(e){}
 const saveSess=()=>{try{localStorage.setItem('volta.s',JSON.stringify(sess))}catch(e){}};
-const me=()=>sess&&S.accounts[sess.acc]?{...S.accounts[sess.acc],id:sess.acc}:null;
+const me=()=>sess&&S.accounts[sess.acc]?{...S.accounts[sess.acc],...(S.privs[sess.acc]||{}),...(sbUser&&sbUser.id===sess.acc?{email:sbUser.email}:{}),id:sess.acc}:null;
 const actingPro=()=>{const m=me();if(!m)return null;if(m.role==='master'&&sess.as&&S.accounts[sess.as])return{...S.accounts[sess.as],id:sess.as};return m.role==='pro'?m:null};
 const salonOf=acc=>acc&&acc.salonId&&S.salons[acc.salonId]?{...S.salons[acc.salonId],id:acc.salonId}:null;
 
@@ -475,6 +544,7 @@ async function compress(file,max=900){
  const url=URL.createObjectURL(file);const img=new Image();await new Promise((r,j)=>{img.onload=r;img.onerror=j;img.src=url});
  const k=Math.min(1,max/Math.max(img.width,img.height));const cv=document.createElement('canvas');cv.width=Math.round(img.width*k);cv.height=Math.round(img.height*k);
  cv.getContext('2d').drawImage(img,0,0,cv.width,cv.height);URL.revokeObjectURL(url);
+ if(sb&&sbUser){try{const b=await new Promise(r=>cv.toBlob(r,'image/jpeg',.82));const path=sbUser.id+'/'+rid()+'.jpg';const{error}=await sb.storage.from('media').upload(path,b,{contentType:'image/jpeg',upsert:false});if(!error)return sb.storage.from('media').getPublicUrl(path).data.publicUrl;console.warn(error)}catch(e){console.warn(e)}}
  if(assets){try{const b=await new Promise(r=>cv.toBlob(r,'image/jpeg',.82));const up=await assets.upload(b);return up.url||('/_blob/'+up.id)}catch(e){console.warn(e)}}
  const k2=Math.min(1,560/Math.max(cv.width,cv.height));if(k2<1){const c2=document.createElement('canvas');c2.width=Math.round(cv.width*k2);c2.height=Math.round(cv.height*k2);c2.getContext('2d').drawImage(cv,0,0,c2.width,c2.height);return c2.toDataURL('image/jpeg',.72)}
  return cv.toDataURL('image/jpeg',.72);
@@ -490,6 +560,7 @@ function render(){renderInner();try{afterRender()}catch(e){console.error(e)}}
 function renderInner(){
  const app=$('#app');const r=location.hash.slice(1);
  if(mode==='loading'){app.innerHTML=`<div class="hero"><div><h1>Velvet</h1><p class="lead">Carregando seu espaço…</p>${slow?`<p class="mut">Está demorando mais que o normal. Seus dados continuam guardados.</p><button class="btn" data-act="demo">Abrir modo demonstração</button>`:''}</div></div>`;return}
+ if(LEGAL[r]){app.innerHTML=viewLegal(r);return}
  if(r.startsWith('s-')){const s=vals('salons',x=>x.slug===r.slice(2))[0];app.innerHTML=s?viewPublic(s):`<div class="hero"><div><h1>Página não encontrada</h1><p class="lead">Esse endereço não existe ou foi desativado.</p><a class="btn pri" href="#">Voltar</a></div></div>`;return}
  const m=me();
  if(!m||m.role==='client'){app.innerHTML=viewLanding();return}
@@ -497,7 +568,7 @@ function renderInner(){
  if(m.role==='master'&&!sess.as){app.innerHTML=viewMaster();return}
  const p=actingPro(),s=salonOf(p);
  if(!s){app.innerHTML=`<div class="hero"><div><h1>Espaço não encontrado</h1><button class="btn" data-act="logout">Sair</button></div></div>`;return}
- const lk=salonLocked(s);if(lk&&m.role!=='master'){app.innerHTML=`<div class="hero"><div><h1>Acesso pausado</h1><p class="lead">${esc(lk)} Fale com o suporte do Velvet para reativar o seu espaço. Seus dados continuam guardados.</p><button class="btn" data-act="logout">Sair</button></div></div>`;return}
+ const lk=salonLocked(s);if(lk&&m.role!=='master'){app.innerHTML=`<div class="hero"><div><h1>Acesso pausado</h1><p class="lead">${esc(lk)} ${sb?'Pague a assinatura para reativar na hora.':'Fale com o suporte do Velvet para reativar o seu espaço.'} Seus dados continuam guardados.</p><div class="row" style="flex-wrap:wrap">${sb&&m.salonId?`<button class="btn pri" data-act="paysub" data-id="${esc(m.salonId)}">Pagar com Pix ou cartão</button>`:''}<button class="btn" data-act="logout">Sair</button></div></div></div>`;return}
  if(!s.setup){app.innerHTML=banner(m,p)+viewOnboard(s);return}
  app.innerHTML=banner(m,p)+viewPro(s,p);
  if(m.role==='pro'&&!m.welcomed&&!UI.welcomeShown&&UI.tour==null){UI.welcomeShown=true;setTimeout(()=>showWelcome(m),450)}
@@ -513,6 +584,155 @@ const MOCK=[
  `<div class="mini"><div class="mhead"><b>Agenda</b><span class="sp"></span><span class="pill">Hoje · 4</span></div>${[['09:00','Renata · Manutenção','Sinal pago','ok'],['11:00','Júlia · Volume','Sinal pendente','warn'],['14:00','Horário livre','','free'],['15:00','Larissa · Design','Confirmada','ok'],['16:30','Aline · Fio a fio','Sinal pago','ok']].map(([h,n,t,c])=>c==='free'?`<div class="r" style="background:transparent;border:1.5px dashed var(--line);box-shadow:none"><b style="width:40px">${h}</b><span class="mut">+ ${n}</span></div>`:`<div class="r" style="border-left:3px solid #e2588f"><b style="width:40px">${h}</b><span class="sp">${n}</span><span class="pill ${c}">${t}</span></div>`).join('')}${mnav('cal')}</div>`,
  `<div class="mini"><div class="mhead"><b>Mensagens</b></div><div class="row" style="gap:5px;margin-bottom:8px"><span class="pill mut">Lembrete</span><span class="pill mut">Sinal</span><span class="pill" style="background:#e2588f;color:#fff">Manutenção</span></div><div class="r"><div class="av">CR</div><b class="sp">Camila Rocha</b><span class="pill bad">22 dias</span></div><div class="bub">Oi Camila! Já faz 22 dias do seu cílios. Tenho horário amanhã às 14:00. Quer que eu reserve? 💕</div><div class="r" style="justify-content:center;background:#25d366;color:#fff;font-weight:700">Enviar no WhatsApp</div><div class="r"><div class="av">BL</div><b class="sp">Beatriz Lima</b><span class="pill bad">sumida</span></div>${mnav('msg')}</div>`,
  `<div class="mini"><div class="mhead"><b>Glow</b><span class="sp"></span><span class="pill">+ Publicar</span></div>${[['JM','Júlia M','img/lash1.jpg',24,'Volume brasileiro, amei!'],['AS','Aline S','img/nail1.jpg',18,'Francesinha com pedrinha 💅']].map(([a,n,im,l,c])=>`<div style="background:var(--card);border-radius:18px;overflow:hidden;box-shadow:0 1px 3px rgba(0,0,0,.08);margin-bottom:10px"><div class="row" style="padding:8px;gap:7px"><div class="av" style="width:28px;height:28px;font-size:11px">${a}</div><b>${n}</b><span class="vb">verificada</span></div><img alt="" src="${im}" style="width:100%;aspect-ratio:4/5;object-fit:cover;display:block"><div style="padding:8px 10px"><b style="color:#e0245e">♥ ${l}</b> · 6 comentários<div style="margin-top:4px"><b>${n.split(' ')[0]}</b> ${c}</div></div></div>`).join('')}${mnav('heart')}</div>`];
+/* ---------- páginas legais ---------- */
+const LEGAL_DATE='8 de dezembro de 2026';
+function legalCo(){const L=window.VELVET_LEGAL||{};return{marca:'Velvet',razao:L.razao||'',doc:L.doc||'',email:L.email||'',whats:L.whats||'',endereco:L.endereco||'',cidade:L.cidade||''}}
+function coLine(){const c=legalCo();return [c.razao||c.marca,c.doc?(c.doc.replace(/\D/g,'').length>11?'CNPJ ':'CPF ')+c.doc:'',c.endereco,c.cidade].filter(Boolean).join(' · ')}
+function contactHtml(){const c=legalCo();return [c.email?`e-mail <a href="mailto:${esc(c.email)}">${esc(c.email)}</a>`:'',c.whats?`WhatsApp <a href="${esc(wa(c.whats,'Olá! Tenho uma dúvida sobre meus dados no Velvet.'))}" target="_blank" rel="noopener">${esc(c.whats)}</a>`:''].filter(Boolean).join(' ou ')||'os canais de contato informados no rodapé'}
+const LEGAL={
+privacidade:['Política de Privacidade',()=>`
+<p>Esta política explica quais dados pessoais o Velvet usa, para quê, com quem compartilha e como você exerce os seus direitos, de acordo com a Lei Geral de Proteção de Dados (Lei 13.709/2018, a LGPD).</p>
+<h2>1. Quem somos</h2>
+<p>O Velvet é um aplicativo de agenda, retorno de clientes e comunidade para profissionais de beleza, operado por ${esc(coLine()||'Velvet')}. Para falar sobre os seus dados, inclusive com o nosso encarregado (DPO), use ${contactHtml()}.</p>
+<h2>2. Nosso papel em cada caso</h2>
+<ul><li><b>Pedidos de teste grátis e contas de lojistas:</b> o Velvet é o <b>controlador</b> desses dados.</li>
+<li><b>Dados das clientes de cada espaço</b> (fichas, agendamentos, histórico): quem decide sobre eles é a profissional dona do espaço, que é a <b>controladora</b>. O Velvet é o <b>operador</b>: guarda e processa esses dados em nome dela, só para fazer o app funcionar.</li></ul>
+<h2>3. Dados que usamos</h2>
+<ul><li><b>Pedido de teste grátis:</b> nome, nome do espaço, WhatsApp, e-mail, cidade, tipo de serviço e a data do seu aceite desta política.</li>
+<li><b>Lojistas:</b> nome, e-mail, telefone, dados do espaço (serviços, preços, horários, chave Pix, fotos) e histórico da assinatura (valor, data, forma de pagamento e situação).</li>
+<li><b>Pagamentos:</b> os dados de cartão são digitados direto no Mercado Pago. <b>O Velvet não recebe nem guarda número de cartão.</b> Recebemos só a confirmação, o valor e a forma de pagamento.</li>
+<li><b>Clientes dos espaços:</b> nome, @ de usuário, e-mail, WhatsApp, data de aniversário (opcional), foto de perfil (opcional), agendamentos, publicações, curtidas e comentários no Glow.</li>
+<li><b>Ficha técnica:</b> a profissional pode anotar detalhes do atendimento, como curvatura, espessura e <b>alergias ou cuidados</b>. Alergia é dado de saúde, considerado <b>dado pessoal sensível</b> pela LGPD. Ele só deve ser registrado com a autorização da cliente e só é usado para a segurança dela no atendimento.</li>
+<li><b>Dados técnicos:</b> registros de acesso (endereço IP, data e hora) e o armazenamento local do navegador que mantém você conectada. Não usamos rastreamento de publicidade.</li></ul>
+<h2>4. Para que usamos e com qual base legal</h2>
+<ul><li>Responder o seu pedido de teste e liberar o acesso: procedimentos preliminares de contrato e o seu consentimento para contato (art. 7º, I e V).</li>
+<li>Prestar o serviço, manter a sua conta, a agenda e o Glow: execução de contrato (art. 7º, V).</li>
+<li>Cobrar a assinatura e emitir comprovantes: execução de contrato e obrigação legal (art. 7º, II e V).</li>
+<li>Guardar registros de acesso por 6 meses: obrigação legal do Marco Civil da Internet (Lei 12.965/2014, art. 15).</li>
+<li>Segurança e prevenção a fraudes: legítimo interesse (art. 7º, IX), sempre respeitando os seus direitos.</li>
+<li>Alergias e cuidados na ficha: consentimento específico da cliente, colhido pela profissional, e proteção da saúde no atendimento (art. 11, I e II, f).</li></ul>
+<h2>5. Com quem compartilhamos</h2>
+<p>Não vendemos dados pessoais. Usamos apenas os fornecedores necessários para o app funcionar:</p>
+<ul><li><b>Supabase:</b> banco de dados, login e fotos. Os servidores podem ficar fora do Brasil. Essa transferência internacional segue o art. 33 da LGPD, com as garantias contratuais do fornecedor.</li>
+<li><b>Mercado Pago:</b> processa os pagamentos da assinatura por Pix e cartão, de acordo com a política de privacidade dele.</li>
+<li><b>GitHub Pages:</b> hospeda os arquivos do site.</li>
+<li><b>WhatsApp:</b> só quando você toca num botão para conversar ou enviar uma mensagem. A conversa acontece no seu WhatsApp.</li>
+<li><b>Autoridades:</b> quando houver ordem judicial ou obrigação legal.</li></ul>
+<h2>6. O que fica visível dentro do app</h2>
+<ul><li>As publicações aprovadas no Glow aparecem na página do espaço.</li>
+<li>Nome, @, foto e bio do seu perfil aparecem para quem está conectado.</li>
+<li>Telefone, e-mail e aniversário ficam numa área privada: só você e o espaço onde você é cliente veem.</li>
+<li>Cada lojista vê só os dados do próprio espaço. Essa separação é garantida pelas regras do banco de dados, não apenas pela tela.</li></ul>
+<h2>7. Por quanto tempo guardamos</h2>
+<ul><li>Dados da conta: enquanto ela estiver ativa.</li>
+<li>Pedidos de teste que não viraram conta: até 12 meses.</li>
+<li>Registros de acesso: 6 meses.</li>
+<li>Comprovantes de pagamento: pelo prazo exigido pela lei fiscal (5 anos).</li>
+<li>Quando você exclui a conta, apagamos ou anonimizamos os dados em até 30 dias, exceto o que a lei manda guardar.</li></ul>
+<h2>8. Seus direitos</h2>
+<p>A LGPD (art. 18) garante a você:</p>
+<ul><li>confirmar se tratamos os seus dados e ter acesso a eles;</li>
+<li>corrigir dados incompletos, errados ou desatualizados;</li>
+<li>pedir anonimização, bloqueio ou eliminação de dados desnecessários;</li>
+<li>pedir a portabilidade dos seus dados;</li>
+<li>saber com quem compartilhamos;</li>
+<li>revogar o consentimento e se opor a um tratamento.</li></ul>
+<p>Clientes podem excluir a própria conta em <b>Meu perfil</b>. Para os outros pedidos, fale com a gente por ${contactHtml()}. Respondemos em até 15 dias. Você também pode reclamar na Autoridade Nacional de Proteção de Dados (ANPD).</p>
+<h2>9. Segurança</h2>
+<ul><li>As senhas são guardadas de forma criptografada pelo serviço de login.</li>
+<li>A conexão é sempre protegida (HTTPS).</li>
+<li>Cada perfil (dono, lojista, cliente, visitante) só acessa o que é dele, por regras aplicadas no próprio banco de dados.</li>
+<li>Os pagamentos acontecem no ambiente do Mercado Pago.</li></ul>
+<p>Se acontecer algum incidente de segurança com risco a você, avisaremos você e a ANPD, como manda o art. 48 da LGPD.</p>
+<h2>10. Menores de idade</h2>
+<p>O Velvet é para maiores de 18 anos. Menores só podem usar com autorização e acompanhamento de um responsável legal.</p>
+<h2>11. Cookies</h2>
+<p>Veja a <a href="#cookies">Política de Cookies</a>.</p>
+<h2>12. Mudanças</h2>
+<p>Se esta política mudar de forma importante, avisaremos no app. A data da versão em vigor fica no topo desta página.</p>`],
+termos:['Termos de Uso',()=>`
+<p>Estes termos valem para quem usa o Velvet: profissionais de beleza (lojistas), as clientes delas e visitantes do site. Ao criar uma conta ou pedir o teste grátis, você concorda com eles e com a <a href="#privacidade">Política de Privacidade</a>. O serviço é oferecido por ${esc(coLine()||'Velvet')}.</p>
+<h2>1. O que é o Velvet</h2>
+<p>O Velvet é um aplicativo com agenda, página de agendamento, Radar de Retorno, mensagens prontas para o WhatsApp, ficha da cliente, controle de produtos e uma comunidade de fotos (Glow) para cada espaço.</p>
+<h2>2. Conta e acesso</h2>
+<ul><li>Use dados verdadeiros e mantenha a sua senha em segredo. O que for feito com a sua conta é sua responsabilidade.</li>
+<li>É preciso ter 18 anos ou mais, ou a autorização de um responsável legal.</li>
+<li>Contas de lojista são criadas pela nossa equipe depois do pedido de teste. No primeiro acesso você cria a sua própria senha.</li></ul>
+<h2>3. Teste grátis, preço e pagamento</h2>
+<ul><li>O teste grátis dura 7 dias, sem cartão e sem cobrança automática.</li>
+<li>Depois do teste, o plano custa <b>R$ 29,90 por mês</b>, pago por Pix ou cartão pelo Mercado Pago.</li>
+<li>Cada pagamento libera 30 dias de uso.</li>
+<li>Se o pagamento atrasar, o espaço fica congelado até a regularização. Os dados continuam guardados.</li>
+<li>Se o preço mudar, avisaremos com pelo menos 30 dias de antecedência. O novo valor só vale a partir do próximo período.</li></ul>
+<h2>4. Cancelamento</h2>
+<p>Você pode cancelar quando quiser, sem multa e sem fidelidade. O acesso continua até o fim do período já pago. Reembolsos seguem a <a href="#reembolso">Política de Reembolso</a>.</p>
+<h2>5. Responsabilidades da lojista</h2>
+<ul><li>Você é a <b>controladora</b> dos dados das suas clientes. Cabe a você ter autorização delas para registrar a ficha técnica, especialmente alergias e cuidados (dado de saúde), e para publicar fotos delas.</li>
+<li>As mensagens prontas são enviadas por você, no seu próprio WhatsApp. Use-as só com clientes que aceitam receber mensagens e respeite os pedidos para parar.</li>
+<li>O sinal das clientes é pago por Pix direto na sua conta. O Velvet não recebe nem intermedia esse dinheiro, e as regras de sinal e cancelamento do seu espaço são definidas por você.</li>
+<li>Preços, serviços, horários e informações da sua página são de sua responsabilidade, assim como cumprir as normas da sua profissão e da vigilância sanitária.</li></ul>
+<h2>6. Glow, fotos e conteúdo</h2>
+<ul><li>Quem publica uma foto garante que ela é sua ou que tem autorização de todas as pessoas que aparecem nela (direito de imagem, art. 20 do Código Civil).</li>
+<li>Fotos de menores de idade só com autorização dos responsáveis.</li>
+<li>É proibido publicar conteúdo ofensivo, discriminatório, falso, com nudez, que viole direitos de outras pessoas ou que seja propaganda enganosa.</li>
+<li>Avaliações e depoimentos precisam ser reais. Não é permitido criar perfis ou comentários falsos.</li>
+<li>O espaço pode aprovar ou remover as publicações da comunidade dele. O Velvet pode remover conteúdo que viole estes termos.</li>
+<li>Ao publicar, você autoriza a exibição do conteúdo dentro do app e na página do espaço, enquanto ele estiver publicado. Você pode apagar as suas publicações quando quiser.</li></ul>
+<h2>7. Uso proibido</h2>
+<p>Não é permitido:</p>
+<ul><li>tentar acessar dados ou contas de outras pessoas;</li>
+<li>testar falhas de segurança sem autorização por escrito;</li>
+<li>usar robôs para copiar dados;</li>
+<li>enviar spam;</li>
+<li>revender o serviço;</li>
+<li>usar o Velvet para qualquer atividade ilegal.</li></ul>
+<h2>8. Disponibilidade e resultados</h2>
+<ul><li>Trabalhamos para manter o app no ar, mas podem acontecer manutenções e falhas de terceiros (internet, servidores, Mercado Pago, WhatsApp).</li>
+<li>Os números do Radar e da calculadora do site são <b>estimativas</b>. Não garantimos um resultado financeiro específico.</li></ul>
+<h2>9. Responsabilidade</h2>
+<p>Respondemos pelos danos que causarmos, nos termos da lei, inclusive do Código de Defesa do Consumidor quando ele se aplicar. Não respondemos por conteúdo publicado por usuários, nem por acordos entre lojistas e as clientes delas.</p>
+<h2>10. Propriedade intelectual</h2>
+<p>A marca Velvet, o design e o código do app são nossos. As fotos e textos publicados continuam sendo de quem os publicou.</p>
+<h2>11. Suspensão</h2>
+<p>Podemos suspender contas que violem estes termos ou a lei. Sempre que possível, avisamos antes e explicamos o motivo.</p>
+<h2>12. Lei e foro</h2>
+<p>Estes termos seguem a lei brasileira. Fica eleito o foro do domicílio do consumidor. Em caso de dúvida, fale com a gente antes por ${contactHtml()}.</p>`],
+cookies:['Política de Cookies',()=>`
+<p>O Velvet <b>não usa cookies de publicidade nem ferramentas de rastreamento ou estatística</b>, como Google Analytics ou Meta Pixel. Também não carregamos fontes nem scripts de outros sites quando você abre a página: tudo vem do nosso próprio endereço.</p>
+<h2>O que guardamos no seu navegador</h2>
+<p>Usamos só armazenamento local (localStorage), que é essencial para o site funcionar:</p>
+<ul><li><b>Sessão de login:</b> mantém você conectada sem digitar a senha a cada visita. Some quando você toca em Sair.</li>
+<li><b>Preferências do painel:</b> por exemplo, se você já viu o tutorial.</li>
+<li><b>Aviso de cookies:</b> lembra que você já leu este aviso.</li></ul>
+<p>Por serem estritamente necessários, eles não dependem de consentimento. Você pode apagá-los a qualquer momento nas configurações do navegador. Se fizer isso, vai precisar entrar de novo.</p>
+<h2>Sites de terceiros</h2>
+<p>Quando você toca em um botão do WhatsApp ou numa página de pagamento do Mercado Pago, você vai para o site deles, que têm as próprias políticas de cookies.</p>
+<h2>Se isso mudar</h2>
+<p>Se um dia usarmos alguma ferramenta de estatística ou publicidade, ela só vai funcionar depois que você aceitar, e esta página será atualizada antes.</p>`],
+reembolso:['Política de Reembolso e Cancelamento',()=>`
+<h2>Teste grátis</h2>
+<p>Os 7 dias de teste não têm cobrança e não pedem cartão. Se não quiser continuar, é só não pagar a assinatura.</p>
+<h2>Direito de arrependimento (7 dias)</h2>
+<p>Pelo art. 49 do Código de Defesa do Consumidor, você pode desistir em até <b>7 dias</b> depois do <b>primeiro pagamento</b>. Nesse caso devolvemos <b>100% do valor</b>, sem precisar explicar o motivo.</p>
+<h2>Depois desse prazo</h2>
+<ul><li>Você pode cancelar quando quiser, sem multa. Não haverá novas cobranças.</li>
+<li>O acesso continua até o fim dos 30 dias já pagos.</li>
+<li>Não devolvemos valor proporcional de um mês já começado, exceto nos casos abaixo.</li></ul>
+<h2>Cobrança errada ou em dobro</h2>
+<p>Devolvemos integralmente qualquer valor cobrado por engano, em duplicidade ou por falha nossa que impediu o uso do serviço.</p>
+<h2>Como pedir</h2>
+<p>Fale com a gente por ${contactHtml()} e informe o e-mail da conta. O reembolso é feito pelo Mercado Pago, no mesmo meio do pagamento:</p>
+<ul><li><b>Pix:</b> devolução em até 7 dias úteis.</li>
+<li><b>Cartão:</b> estorno solicitado em até 7 dias úteis. Pode aparecer em até duas faturas, conforme o banco emissor.</li></ul>
+<h2>Sinal pago às profissionais</h2>
+<p>O sinal que a cliente paga por Pix vai direto para a conta da profissional. O Velvet não recebe esse dinheiro. Devolução, remarcação e cancelamento do sinal seguem as regras de cada espaço. Para isso, fale direto com a profissional.</p>`]};
+function viewLegal(k){const L=LEGAL[k];return `<div class="ln legalpg"><header class="lnav"><a class="brand" href="#" style="text-decoration:none"><i></i>Velvet</a><span class="sp"></span><a class="btn sm ghost" href="#">Voltar ao site</a></header>
+ <main id="conteudo" class="wrap legal"><p class="lab">Atualizado em ${LEGAL_DATE}</p><h1>${L[0]}</h1>${L[1]()}
+ <nav class="legalnav" aria-label="Documentos">${Object.entries(LEGAL).filter(([x])=>x!==k).map(([x,v])=>`<a href="#${x}">${v[0]}</a>`).join('')}</nav></main>${legalFoot()}</div>`}
+function legalFoot(){const c0=legalCo(),co=c0.razao||c0.doc?coLine():'';return `<footer class="foot lfoot"><div><div class="brand"><i></i>Velvet</div><p style="margin:6px 0 0">${esc(co||'Agenda, retorno e comunidade para salões de beleza.')}</p>${legalCo().email?`<p style="margin:4px 0 0"><a href="mailto:${esc(legalCo().email)}">${esc(legalCo().email)}</a></p>`:''}</div>
+ <nav aria-label="Informações legais" class="flinks"><a href="#privacidade">Privacidade</a><a href="#termos">Termos de uso</a><a href="#cookies">Cookies</a><a href="#reembolso">Reembolso</a></nav></footer>`}
+function cookieBar(){let seen=false;try{seen=localStorage.getItem('velvet.ck')==='1'}catch(e){}if(seen)return'';return `<div class="ckbar" role="region" aria-label="Aviso de cookies"><p>Usamos só o armazenamento essencial para manter você conectada. <b>Sem rastreamento e sem publicidade.</b> <a href="#cookies">Saiba mais</a></p><button class="btn sm pri" data-act="ckok">Entendi</button></div>`}
+
 /* nova página inicial */
 const HTABS=[
  ['Radar',`<span class="ic" style="background:#e5508a">${'R$'}</span><span><b>Camila passou 4 dias do prazo</b><small>Radar de Retorno · R$ 160 esperando</small></span>`],
@@ -544,19 +764,19 @@ function viewLanding(){
   ['Como funciona o sinal no Pix?','Você coloca sua chave Pix e o valor do sinal. A cliente vê a chave na hora de agendar, e o horário aparece como "sinal pendente" até você confirmar que recebeu.'],
   ['E depois dos 7 dias?','Você continua por R$ 29,90 por mês, sem fidelidade. Se parar de pagar, a conta fica congelada e seus dados ficam guardados.'],
   ['Consigo usar no computador e no celular?','Sim. O painel é o mesmo nos dois, e no celular ele vira um app com menu embaixo.']];
- return `<div class="ln"><div id="prog"></div>
+ return `<div class="ln"><button class="skip" data-act="skipto">Pular para o conteúdo</button><div id="prog"></div>
 
- <header class="lnav"><div class="brand"><i></i>Velvet</div><nav class="links">${links.map(([k,l])=>`<button data-act="goto" data-v="${k}">${l}</button>`).join('')}</nav><span class="sp"></span>${m&&m.role==='client'?'':`${PUB?'':'<button class="btn sm ghost hidem" data-act="goto" data-v="auth" data-tab="entrar">Entrar</button>'}<button class="btn sm pri hidem" data-act="goto" data-v="auth" data-tab="criar">Testar grátis</button>`}<button class="burger" data-act="burger" aria-label="Abrir menu"><span></span><span></span></button></header>
+ <header class="lnav"><div class="brand"><i></i>Velvet</div><nav class="links">${links.map(([k,l])=>`<button data-act="goto" data-v="${k}">${l}</button>`).join('')}</nav><span class="sp"></span>${m&&m.role==='client'?'':`${PUB?'':'<button class="btn sm ghost hidem" data-act="goto" data-v="auth" data-tab="entrar">Entrar</button>'}<button class="btn sm pri hidem" data-act="goto" data-v="auth" data-tab="criar">Testar grátis</button>`}<button class="burger" data-act="burger" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span></button></header>
  <div class="mmenu">${links.map(([k,l])=>`<button data-act="goto" data-v="${k}">${l}</button>`).join('')}${PUB?'':'<button data-act="goto" data-v="auth" data-tab="entrar">Entrar</button>'}<button data-act="goto" data-v="auth" data-tab="criar">Testar 7 dias grátis</button></div>
 
- <section class="hero2"><div class="wrap hg">
+ <section class="hero2" id="conteudo" tabindex="-1"><div class="wrap hg">
   <div><span class="lab rv" data-k="h0">Para lash, sobrancelha e unha</span>
    <h1 class="rv d1" data-k="h1">Cliente sumida é <span class="ul">dinheiro parado.</span><br><em>O Velvet traz de volta.</em></h1>
    <p class="sub rv d2" data-k="h2">Ele avisa <b>quem passou do prazo da manutenção</b>, deixa a mensagem pronta no WhatsApp e segura o horário com <b>sinal no Pix</b>.</p>
    <div class="cta rv d3" data-k="h3">${go('Quero testar 7 dias grátis')}<button class="tlink" style="background:none;border-width:0 0 1.5px;cursor:pointer;font:inherit;font-weight:600" data-act="goto" data-v="telas">Ver as telas do app</button></div>
    <div class="micro rv d3" data-k="h4"><span>${chk}Sem cartão</span><span>${chk}Sem baixar app</span><span>${chk}Pronto em 5 minutos</span></div>
    <div class="hwho rv d4" data-k="h5"><div class="cats">${Object.keys(CATS).slice(0,4).map(k=>`<span>${ico(k,'s16')}</span>`).join('')}</div><span>Feito para quem trabalha sozinha ou com equipe pequena e vive no WhatsApp.</span></div></div>
-  <div class="hphone"><div class="noti" aria-live="polite">${HTABS[ht][1]}</div>${iphone(MOCK).replace(/scr (on)?" data-s="(\d)"/g,(x,on,i)=>`scr ${+i===ht?'on':''}" data-s="${i}"`)}
+  <div class="hphone"><div class="noti" aria-hidden="true">${HTABS[ht][1]}</div><div aria-hidden="true">${iphone(MOCK).replace(/scr (on)?" data-s="(\d)"/g,(x,on,i)=>`scr ${+i===ht?'on':''}" data-s="${i}"`)}</div><p class="sr">Exemplo das telas do app: Radar de Retorno, agenda, mensagens e Glow.</p>
    <div class="htabs ${UI.htStop?'stop':''}" role="tablist" aria-label="Telas do app">${HTABS.map(([l],i)=>`<button role="tab" aria-selected="${i===ht}" class="${i===ht?'on':''}" data-act="htab" data-v="${i}">${l}</button>`).join('')}</div></div>
  </div></section>
 
@@ -595,6 +815,7 @@ function viewLanding(){
  <section class="sec" id="glow" style="background:var(--soft)"><div class="wrap glow2">
   <div><span class="lab rv" data-k="g0">Glow</span><h2 class="rv d1" data-k="g1">Suas clientes postam. <em>As novas chegam.</em></h2>
    <p class="intro rv d2" data-k="g2">Uma comunidade só do seu espaço, parecida com o Instagram, mas sem algoritmo escondendo seu trabalho.</p>
+   <p class="mut sm rv d3" data-k="g5" style="margin-top:12px">As fotos ao lado são de trabalhos reais, com autorização. Os números de curtidas são um exemplo de como aparece no app.</p>
    <ol class="rv d3" data-k="g3"><li>A cliente sai do atendimento e posta a foto</li><li>As outras curtem e comentam</li><li>Quem chega na sua página vê fotos reais, com selo de cliente verificada</li></ol></div>
   <div class="mason rv d2" data-k="g4">${[['img/lash1.jpg','Volume brasileiro',24],['img/brow3.jpg','Antes e depois',41],['img/nail1.jpg','Francesinha',18],['img/lash3.jpg','Fio a fio',15],['img/brow1.jpg','Design com henna',22],['img/lash2.jpg','Lash lifting',19]].map(([im,cap,l])=>`<figure><img alt="${esc(cap)}" src="${esc(safeImg(im))}" loading="lazy"><figcaption>${esc(cap)}<b>♥ ${l}</b></figcaption></figure>`).join('')}</div>
  </div></section>
@@ -608,7 +829,7 @@ function viewLanding(){
  <section class="sec" id="preco"><div class="wrap pricing">
   <div><span class="lab rv" data-k="p0">Preço</span><h2 class="rv d1" data-k="p1">Uma cliente que volta <em>paga o mês.</em></h2>
    <p class="intro rv d2" data-k="p2">Sistemas de salão costumam cobrar por equipe, por agendamento ou por recurso. Aqui é um preço só.</p>
-   <div class="anchor rv d3" data-k="p3"><div><span>Sistemas completos de salão</span><s>R$ 38 a R$ 100/mês</s></div><div><span>Uma manutenção de cílios</span><span>R$ 100 a R$ 180</span></div><div class="me"><span>Velvet, com tudo</span><b>R$ 29,90/mês</b></div></div></div>
+   <div class="anchor rv d3" data-k="p3"><div><span>Outros sistemas de salão (média de mercado)</span><span>R$ 38 a R$ 100/mês</span></div><div><span>Uma manutenção de cílios</span><span>R$ 100 a R$ 180</span></div><div class="me"><span>Velvet, com tudo</span><b>R$ 29,90/mês</b></div></div></div>
   <div class="plan rv d2" data-k="p4"><div class="mut">Plano Salão</div><div class="amt">R$ 29,90<small>/mês</small></div><div class="mut">Depois de 7 dias grátis. Sem fidelidade.</div>
    <ul><li>Radar de Retorno e agenda ilimitada</li><li>Página própria com sinal no Pix</li><li>Mensagens prontas para o WhatsApp</li><li>Comunidade Glow das suas clientes</li><li>Ficha técnica, produtos e estoque</li></ul>
    ${go('Quero meus 7 dias grátis','btn pri big" style="width:100%')}
@@ -624,9 +845,9 @@ function viewLanding(){
   ${PUB?'':`<div class="tabsw" data-ind="auth"><span class="ind"></span><button class="${UI.authTab==='criar'?'on':''}" data-act="authtab" data-v="criar">Testar 7 dias grátis</button><button class="${UI.authTab==='entrar'||UI.authTab==='master'?'on':''}" data-act="authtab" data-v="entrar">Entrar</button></div>`}
   ${UI.authTab==='entrar'||UI.authTab==='master'?`<form data-form="login"><label for="le">E-mail</label><input id="le" name="email" type="email" autocomplete="email" required><label for="lp">Senha</label><input id="lp" name="pw" type="password" autocomplete="current-password" required><div style="margin-top:16px"><button class="btn pri big" style="width:100%">Entrar</button></div></form>`
   :UI.leadSent?`<div style="text-align:center;padding:26px 6px"><div style="display:inline-grid;place-items:center;width:64px;height:64px;border-radius:50%;background:var(--soft);color:var(--brand)">${ico('heart')}</div><h2 style="margin-top:14px">Recebemos seu pedido!</h2><p class="mut">Em breve a nossa equipe chama você no WhatsApp para liberar seus 7 dias grátis.</p><button class="btn" data-act="leadnew">Enviar outro pedido</button></div>`:`<form data-form="lead">
-   <label for="ln">Seu nome</label><input id="ln" name="name" required autocomplete="name"><label for="ls">Nome do seu espaço</label><input id="ls" name="salon" required placeholder="Ex.: Studio Bia Lash"><label for="lw">WhatsApp</label><input id="lw" name="phone" inputmode="tel" required placeholder="11 99999-9999"><label for="lm">E-mail</label><input id="lm" name="email" type="email" autocomplete="email"><div class="grid2" style="gap:0 14px"><div><label for="lc">Cidade</label><input id="lc" name="city"></div><div><label for="lt">O que você faz</label><select id="lt" name="cat">${Object.values(CATS).map(c=>`<option>${esc(c.n)}</option>`).join('')}<option>Outro</option></select></div></div><div style="margin-top:18px"><button class="btn pri big" style="width:100%">Quero testar 7 dias grátis</button></div><p class="mut sm" style="text-align:center;margin:12px 0 0">Sem cartão. A gente só usa seu WhatsApp para liberar o acesso.</p></form>`}`}</div></div></section>
+   <label for="ln">Seu nome</label><input id="ln" name="name" required autocomplete="name"><label for="ls">Nome do seu espaço</label><input id="ls" name="salon" required placeholder="Ex.: Studio Bia Lash"><label for="lw">WhatsApp</label><input id="lw" name="phone" inputmode="tel" required placeholder="11 99999-9999"><label for="lm">E-mail</label><input id="lm" name="email" type="email" autocomplete="email"><div class="grid2" style="gap:0 14px"><div><label for="lc">Cidade</label><input id="lc" name="city"></div><div><label for="lt">O que você faz</label><select id="lt" name="cat">${Object.values(CATS).map(c=>`<option>${esc(c.n)}</option>`).join('')}<option>Outro</option></select></div></div><label class="ck"><input type="checkbox" name="consent" required> <span>Li a <a href="#privacidade" target="_blank" rel="noopener">Política de Privacidade</a> e aceito ser contatada pelo WhatsApp e e-mail sobre o teste.</span></label><div style="margin-top:14px"><button class="btn pri big" style="width:100%">Quero testar 7 dias grátis</button></div><p class="mut sm" style="text-align:center;margin:12px 0 0">Sem cartão. A gente só usa seu WhatsApp para liberar o acesso.</p></form>`}`}</div></div></section>
 
- <footer class="foot"><div class="brand"><i></i>Velvet</div><span>Agenda, retorno e comunidade para salões de beleza.</span>${PUB?'<span></span>':'<button class="btn sm ghost" data-act="goto" data-v="auth" data-tab="entrar">Entrar</button>'}</footer>
+ ${legalFoot()}
  ${m&&m.role==='client'?'':`<div class="mcta"><div><b>7 dias grátis</b>sem cartão de crédito</div><button class="btn" data-act="goto" data-v="auth" data-tab="criar">Testar grátis</button></div>`}
  </div>`;
 }
@@ -674,7 +895,8 @@ function viewMaster(){
   <div class="card list">${ss.length?ss.map(s=>{const acc=vals('accounts',a=>a.salonId===s.id&&a.role==='pro')[0];const[l,c]=subInfo(s);return `<div class="li">${avatar(s.name,s.avatar)}<div class="sp"><b>${esc(s.name||'(sem nome)')}</b> <span class="pill ${c}">${esc(l)}</span>${s.setup?'':' <span class="pill mut">aguardando configuração</span>'}<div class="mut sm">${esc(acc?.name||'')} · ${esc(acc?.email||'')} · ${clientsOf(s.id).length} clientes · ${vals('posts',x=>x.salonId===s.id).length} posts</div></div>
    <div class="row"><a class="btn sm" href="#s-${esc(s.slug)}">Página</a>${acc?`<button class="btn sm" data-act="imp" data-id="${esc(acc.id)}">Entrar como ela</button><button class="btn sm" data-act="resetpw" data-id="${esc(acc.id)}">Nova senha</button>`:''}<button class="btn sm pri" data-act="sub" data-id="${esc(s.id)}">Assinatura</button></div></div>`}).join(''):`<div class="empty">Nenhuma loja ainda. Crie a primeira conta de lojista.</div>`}</div>${tst.length?`<h2 style="margin:26px 0 6px">Contas de teste</h2><p class="mut sm" style="margin:0 0 12px">Só você vê. Não entram nos números, nas assinaturas nem na base.</p><div class="card list">${tst.map(s=>{const acc=vals('accounts',a=>a.salonId===s.id&&a.role==='pro')[0];return `<div class="li">${avatar(s.name,s.avatar)}<div class="sp"><b>${esc(s.name)}</b> <span class="pill mut">teste</span><div class="mut sm">Lojista: ${esc(acc?.email||'')}${vals('accounts',x=>x.test&&x.role==='client').map(x=>' · Cliente: '+esc(x.email)).join('')}</div></div><div class="row"><a class="btn sm" href="#s-${esc(s.slug)}">Página</a>${acc?`<button class="btn sm" data-act="imp" data-id="${esc(acc.id)}">Entrar como ela</button>`:''}</div></div>`}).join('')}</div>`:''}`;
  else if(tab==='assin')body=`<div class="row" style="margin:6px 0 14px"><h2 class="sp">Assinaturas</h2></div>
-  <div class="card list">${ss.map(s=>{const[l,c]=subInfo(s),lp=lastPay(s.id);return `<div class="li"><div class="sp"><b>${esc(s.name||'(sem nome)')}</b> <span class="pill ${c}">${esc(l)}</span><div class="mut sm">${money(s.price||0)}/mês · vence ${esc(fmtDate(s.dueDate))} · último pagamento ${lp?esc(fmtDate(lp.date))+' ('+money(lp.amount)+')':'nenhum'}</div></div>
+  ${(()=>{const em=ss.filter(s=>subInfo(s)[1]==='ok').length,vw=ss.filter(s=>subInfo(s)[1]==='warn').length,bd=ss.filter(s=>subInfo(s)[1]==='bad').length;return `<div class="row" style="flex-wrap:wrap;gap:8px;margin:0 0 12px"><span class="pill ok">Em dia: ${em}</span><span class="pill warn">Vencendo ou em teste: ${vw}</span><span class="pill bad">Atrasadas: ${bd}</span><span class="sp"></span><button class="btn sm" data-act="subcsv">Copiar planilha</button>${sb?'<button class="btn sm" data-act="notifon">Avisar quando cair pagamento</button>':''}</div>`})()}
+  <div class="card list">${ss.map(s=>{const[l,c]=subInfo(s),lp=lastPay(s.id),pend=sb&&vals('charges',x=>x.salonId===s.id&&x.status==='pendente').length;return `<div class="li"><div class="sp"><b>${esc(s.name||'(sem nome)')}</b> <span class="pill ${c}">${esc(l)}</span>${pend?' <span class="pill warn">cobrança aberta</span>':''}<div class="mut sm">${money(s.price||0)}/mês · vence ${esc(fmtDate(s.dueDate))} · último pagamento ${lp?esc(fmtDate(lp.date))+' ('+money(lp.amount)+(lp.method?' · '+esc(lp.method):'')+')':'nenhum'}</div></div>${sb?`<button class="btn sm pri" data-act="paysub" data-id="${esc(s.id)}">Cobrar</button>`:''}
    <div class="row">${s.plan==='ativo'?'':`<button class="btn sm ok" data-act="subset" data-id="${esc(s.id)}" data-v="ativo">${s.plan==='teste'?'Ativar':'Reativar'}</button>`}${['ativo','teste'].includes(s.plan||'teste')?`<button class="btn sm" data-act="subset" data-id="${esc(s.id)}" data-v="congelado">Congelar</button>`:''}<button class="btn sm pri" data-act="sub" data-id="${esc(s.id)}">Pagamentos</button></div></div>`}).join('')||'<div class="empty">Nenhuma assinatura.</div>'}</div>`;
  else{const q=UI.mq.toLowerCase();const rows=cl.filter(c=>!q||(c.name+' '+c.phone+' '+(c.email||'')).toLowerCase().includes(q));
   body=`<div class="row" style="margin:6px 0 14px"><h2 class="sp">Base de dados</h2><button class="btn" data-act="csv">Copiar planilha (CSV)</button></div><input id="mq" placeholder="Buscar por nome, telefone ou e-mail" value="${esc(UI.mq)}" aria-label="Buscar"><p class="mut sm">${rows.length} clientes · ${vals('accounts',a=>!a.test&&a.role!=='master').length} contas cadastradas</p>
@@ -799,7 +1021,7 @@ function tConfig(s,p){
  <div class="card" id="cfg-svc" style="margin-top:14px"><div class="row"><h3 class="sp">Serviços e preços</h3><button class="btn sm" data-act="addsvc">+ Serviço</button></div><p class="mut sm">“Volta em” é o número de dias até a manutenção. É o que alimenta o Radar. Use 0 para serviço avulso.</p>
   ${(s.services||[]).map(v=>`<div class="svc" data-svc="${esc(v.id)}"><div><label>Serviço</label><input data-sf="name" value="${esc(v.name)}"></div><div><label>Preço R$</label><input data-sf="price" type="number" min="0" value="${esc(v.price)}"></div><div><label>Duração (min)</label><input data-sf="dur" type="number" min="5" step="5" value="${esc(v.dur)}"></div><div><label>Volta em (dias)</label><input data-sf="cycle" type="number" min="0" value="${esc(v.cycle)}"></div><button class="btn sm" data-act="delsvc" data-id="${esc(v.id)}" aria-label="Remover ${esc(v.name)}">Remover</button></div>`).join('')||'<div class="empty">Nenhum serviço.</div>'}</div>
  <div class="card" id="cfg-hours" style="margin-top:14px"><h3>Horários de atendimento</h3>${hoursForm(s)}</div>
- <div class="card" id="cfg-acc" style="margin-top:14px"><div class="row"><h3 class="sp">Sua conta</h3><button class="btn sm" data-act="tourstart">Rever tutorial</button></div><p class="mut sm">${esc(p.email)}</p><form data-form="chpass" class="row"><input name="pw" type="password" minlength="6" placeholder="Nova senha" aria-label="Nova senha" style="max-width:260px" autocomplete="new-password"><button class="btn">Trocar senha</button></form></div>`;
+ ${sb&&me()?.role!=='master'?subCard(s):''}<div class="card" id="cfg-acc" style="margin-top:14px"><div class="row"><h3 class="sp">Sua conta</h3><button class="btn sm" data-act="tourstart">Rever tutorial</button></div><p class="mut sm">${esc(p.email)}</p><form data-form="chpass" class="row"><input name="pw" type="password" minlength="6" placeholder="Nova senha" aria-label="Nova senha" style="max-width:260px" autocomplete="new-password"><button class="btn">Trocar senha</button></form></div>`;
 }
 
 /* comunidade Velvet */
@@ -826,7 +1048,7 @@ function profileModal(id){const a=S.accounts[id];if(!a)return;const sid=curSalon
  const ps=vals('posts',x=>x.accId===id&&!x.bySalon&&x.salonId===sid&&(x.status!=='pendente'||mine)).sort((a,b)=>(b.at||0)-(a.at||0));const likes=ps.reduce((n,x)=>n+(x.likes||[]).length,0);
  openModal(`<div class="row">${avatar(a.name,a.avatar).replace('class="av"','class="av" style="width:84px;height:84px;font-size:30px"')}<div class="sp"><h2>${esc(a.name)}</h2>${a.handle?`<div class="mut">@${esc(a.handle)}</div>`:''}${isVerified(sid,id)?'<span class="vb">cliente verificada</span>':''}</div></div>
  ${a.bio?`<p>${esc(a.bio)}</p>`:''}<div class="row" style="margin:10px 0"><span><b>${ps.length}</b> publicações</span><span><b>${likes}</b> curtidas</span></div>
- <div class="feed">${ps.map(x=>`<button data-act="post" data-id="${esc(x.id)}"><img alt="" src="${esc(safeImg(x.img))}"><span class="lk">♥ ${(x.likes||[]).length}</span></button>`).join('')}</div>${ps.length?'':'<div class="empty">Ainda sem publicações.</div>'}
+ <div class="feed">${ps.map(x=>`<button data-act="post" data-id="${esc(x.id)}" aria-label="Abrir publicação"><img alt="" src="${esc(safeImg(x.img))}"><span class="lk">♥ ${(x.likes||[]).length}</span></button>`).join('')}</div>${ps.length?'':'<div class="empty">Ainda sem publicações.</div>'}
  <div class="row" style="margin-top:14px">${mine?'<button class="btn" data-act="editprof">Editar perfil</button>':''}<button class="btn" data-act="close">Fechar</button></div>`)}
 function editProfModal(){const a=me();openModal(`<h2>Editar perfil</h2><form data-form="editprof"><div class="row" style="margin-top:10px">${avatar(a.name,a.avatar).replace('class="av"','class="av" style="width:72px;height:72px;font-size:24px"')}<label class="btn sm" style="margin:0">Trocar foto<input type="file" name="avatarfile" accept="image/*" hidden></label></div>
  <label for="en">Nome</label><input id="en" name="name" required value="${esc(a.name)}"><label for="eh">Nome de usuário</label><input id="eh" name="handle" value="${esc(a.handle||'')}" placeholder="ex.: julia.martins"><label for="eb">Bio</label><textarea id="eb" name="bio" maxlength="160" style="min-height:70px">${esc(a.bio||'')}</textarea><label for="ew">WhatsApp</label><input id="ew" name="phone" inputmode="tel" value="${esc(a.phone||'')}">
@@ -859,7 +1081,7 @@ function gate(s){const ps=vals('posts',x=>x.salonId===s.id&&x.status!=='pendente
  <div class="card"><div class="tabsw" data-ind="gate"><span class="ind"></span><button class="${v==='entrar'?'on':''}" data-act="gtab" data-v="entrar">Entrar</button><button class="${v==='criar'?'on':''}" data-act="gtab" data-v="criar">Criar conta</button></div>${authForms(v)}</div></section>`}
 function authForms(v){return v==='entrar'?`<form data-form="clogin"><label for="xe">E-mail</label><input id="xe" name="email" type="email" required autocomplete="email"><label for="xp">Senha</label><input id="xp" name="pw" type="password" required autocomplete="current-password"><div style="margin-top:16px"><button class="btn pri" style="width:100%">Entrar</button></div></form>`
  :`<form data-form="csignup"><div class="row" style="margin-top:6px"><div class="av" id="avprev" style="width:64px;height:64px">${ico('users')}</div><label class="btn sm" style="margin:0">Foto de perfil<input type="file" name="avatarfile" accept="image/*" data-act="avprev" hidden></label></div>
- <label for="yn">Nome</label><input id="yn" name="name" required autocomplete="name"><label for="yh">Nome de usuário (opcional)</label><input id="yh" name="handle" placeholder="ex.: julia.martins"><label for="yw">WhatsApp</label><input id="yw" name="phone" inputmode="tel" required><label for="ye">E-mail</label><input id="ye" name="email" type="email" required autocomplete="email"><label for="yb">Aniversário (opcional)</label><input id="yb" name="birthday" type="date"><label for="yp">Senha</label><input id="yp" name="pw" type="password" minlength="6" required autocomplete="new-password"><div style="margin-top:16px"><button class="btn pri" style="width:100%">Criar minha conta</button></div></form>`}
+ <label for="yn">Nome</label><input id="yn" name="name" required autocomplete="name"><label for="yh">Nome de usuário (opcional)</label><input id="yh" name="handle" placeholder="ex.: julia.martins"><label for="yw">WhatsApp</label><input id="yw" name="phone" inputmode="tel" required><label for="ye">E-mail</label><input id="ye" name="email" type="email" required autocomplete="email"><label for="yb">Aniversário (opcional)</label><input id="yb" name="birthday" type="date"><label for="yp">Senha</label><input id="yp" name="pw" type="password" minlength="6" required autocomplete="new-password"><label class="ck"><input type="checkbox" name="terms" required> <span>Tenho 18 anos ou mais e aceito os <a href="#termos" target="_blank" rel="noopener">Termos de Uso</a> e a <a href="#privacidade" target="_blank" rel="noopener">Política de Privacidade</a>.</span></label><div style="margin-top:16px"><button class="btn pri" style="width:100%">Criar minha conta</button></div></form>`}
 function myClient(s,cl){return cl?vals('clients',c=>c.salonId===s.id&&c.accId===cl.id)[0]:null}
 function cInicio(s,cl,staff){
  const c=myClient(s,cl),mine=c?vals('appts',a=>a.clientId===c.id&&a.date>=TODAY()&&live(a)).sort((a,b)=>(a.date+a.time).localeCompare(b.date+b.time)):[];
@@ -867,7 +1089,7 @@ function cInicio(s,cl,staff){
  return `${r&&['vence','atrasada','sumida'].includes(r.st)?`<div class="radar" style="margin-bottom:14px"><b>${r.left>=0?`Sua manutenção de ${esc(r.svc?.name||'')} vence ${r.left===0?'hoje':'em '+r.left+' dias'}`:`Sua manutenção de ${esc(r.svc?.name||'')} passou ${-r.left} dias`}</b><div class="row" style="margin-top:10px"><button class="btn sm" data-act="book" data-s="${esc(r.svc?.id||'')}">Agendar agora</button></div></div>`:''}
  <div class="card"><div class="row"><h3 class="sp">Seus próximos horários</h3><button class="btn pri sm" data-act="book" ${staff?'disabled':''}>Agendar</button></div>
  <div class="list" style="margin-top:6px">${mine.map(a=>`<div class="li"><div class="sp"><b>${esc(dayWord(a.date))} às ${esc(a.time)}</b> <span class="pill ${STA[a.status]?.[1]}">${STA[a.status]?.[0]}</span><div class="mut sm">${esc(svcOf(s,a.serviceId)?.name||'')}${a.deposit&&!a.depPaid?` · sinal ${money(a.deposit)} pendente`:''}</div></div>${a.deposit&&!a.depPaid&&s.pix?`<button class="btn sm" data-act="copytxt" data-v="${esc(s.pix)}">Copiar Pix</button>`:''}</div>`).join('')||`<div class="empty">${staff?'A cliente vê aqui os horários dela.':'Nenhum horário marcado.'}</div>`}</div></div>
- ${ps.length?`<div class="row" style="margin:22px 0 10px"><h3 class="sp">Novidades no Glow</h3><button class="btn sm" data-act="ctab" data-v="glow">Ver tudo</button></div><div class="feed">${ps.map(x=>`<button data-act="post" data-id="${esc(x.id)}"><img alt="" src="${esc(safeImg(x.img))}"><span class="lk">♥ ${(x.likes||[]).length}</span></button>`).join('')}</div>`:''}
+ ${ps.length?`<div class="row" style="margin:22px 0 10px"><h3 class="sp">Novidades no Glow</h3><button class="btn sm" data-act="ctab" data-v="glow">Ver tudo</button></div><div class="feed">${ps.map(x=>`<button data-act="post" data-id="${esc(x.id)}" aria-label="Abrir publicação"><img alt="" src="${esc(safeImg(x.img))}"><span class="lk">♥ ${(x.likes||[]).length}</span></button>`).join('')}</div>`:''}
  <h3 style="margin-top:22px">Horários de atendimento</h3><div class="card list" style="margin-top:8px">${[1,2,3,4,5,6,0].map(d=>`<div class="li"><span class="sp">${WDL[d]}</span><b>${h[d]?.on?esc(h[d].from)+' às '+esc(h[d].to):'<span class="mut">Fechado</span>'}</b></div>`).join('')}</div>`}
 function cServicos(s,cl,staff){return `<h2>Serviços</h2>${(s.services||[]).map(v=>`<div class="svcard"><div class="sp"><b>${esc(v.name)}</b><div class="mut sm">${esc(v.dur)} min${v.cycle?` · manutenção a cada ${esc(v.cycle)} dias`:''}</div></div><b style="white-space:nowrap">${money(v.price)}</b><button class="btn sm pri" data-act="book" data-s="${esc(v.id)}" ${staff?'disabled':''}>Agendar</button></div>`).join('')||'<div class="empty">Nenhum serviço cadastrado.</div>'}
  ${(s.products||[]).length?`<h2 style="margin-top:26px">Produtos</h2>${s.products.map(x=>`<div class="svcard"><div class="sp"><b>${esc(x.name)}</b><div class="mut sm">${Number(x.stock)>0?'Disponível':'Esgotado'}</div></div><b style="white-space:nowrap">${money(x.price)}</b>${s.phone?`<a class="btn sm" target="_blank" rel="noopener" href="${esc(wa(s.phone,'Oi! Tenho interesse no produto '+x.name+'.'))}">Quero</a>`:''}</div>`).join('')}`:''}`}
@@ -879,8 +1101,8 @@ function cGlow(s,cl,staff){const m=me();const ver=cl&&isVerified(s.id,cl.id),can
 function cPerfil(s,cl){const c=myClient(s,cl),hist=c?vals('appts',a=>a.clientId===c.id).sort((a,b)=>b.date.localeCompare(a.date)):[];
  const ps=vals('posts',x=>x.accId===cl.id&&x.salonId===s.id&&!x.bySalon).sort((a,b)=>(b.at||0)-(a.at||0));
  return `<div class="card"><div class="row">${avatar(cl.name,cl.avatar).replace('class="av"','class="av" style="width:84px;height:84px;font-size:30px"')}<div class="sp"><h2>${esc(cl.name)}</h2>${cl.handle?`<div class="mut">@${esc(cl.handle)}</div>`:''}${isVerified(s.id,cl.id)?'<span class="vb">cliente verificada</span>':''}</div></div>${cl.bio?`<p>${esc(cl.bio)}</p>`:''}
- <div class="row" style="margin-top:10px"><button class="btn sm" data-act="editprof">Editar perfil</button><button class="btn sm ghost" data-act="logout">Sair</button></div></div>
- <h3 style="margin:20px 0 10px">Minhas publicações</h3><div class="feed">${ps.map(x=>`<button data-act="post" data-id="${esc(x.id)}"><img alt="" src="${esc(safeImg(x.img))}"><span class="lk">${x.status==='pendente'?'em análise':'♥ '+(x.likes||[]).length}</span></button>`).join('')}</div>${ps.length?'':'<div class="empty">Você ainda não publicou.</div>'}
+ <div class="row" style="margin-top:10px;flex-wrap:wrap"><button class="btn sm" data-act="editprof">Editar perfil</button><button class="btn sm ghost" data-act="logout">Sair</button><button class="btn sm ghost" data-act="delme">Excluir minha conta</button></div></div>
+ <h3 style="margin:20px 0 10px">Minhas publicações</h3><div class="feed">${ps.map(x=>`<button data-act="post" data-id="${esc(x.id)}" aria-label="Abrir publicação"><img alt="" src="${esc(safeImg(x.img))}"><span class="lk">${x.status==='pendente'?'em análise':'♥ '+(x.likes||[]).length}</span></button>`).join('')}</div>${ps.length?'':'<div class="empty">Você ainda não publicou.</div>'}
  <h3 style="margin:20px 0 10px">Meus atendimentos</h3><div class="card list">${hist.map(a=>`<div class="li"><div class="sp">${esc(fmtD(a.date))} · ${esc(svcOf(s,a.serviceId)?.name||'')}</div><span class="pill ${STA[a.status]?.[1]}">${STA[a.status]?.[0]}</span></div>`).join('')||'<div class="empty">Nenhum atendimento ainda.</div>'}</div>`}
 
 /* boas-vindas + tour */
@@ -985,7 +1207,7 @@ function clientModal(s,id){
  const c=id?S.clients[id]:{name:'',phone:''},fs=[...new Set((s.cats||[]).flatMap(k=>CATS[k]?.f||[]))],f=c.ficha||{};
  const hist=id?apptsOf(s.id).filter(a=>a.clientId===id).sort((a,b)=>b.date.localeCompare(a.date)):[];
  openModal(`<h2>${id?esc(c.name):'Nova cliente'}</h2><form data-form="client" data-id="${esc(id||'')}">
- <div class="grid2"><div><label for="kn">Nome</label><input id="kn" name="name" value="${esc(c.name)}" required></div><div><label for="kp">WhatsApp</label><input id="kp" name="phone" inputmode="tel" value="${esc(c.phone||'')}"></div><div><label for="kb">Aniversário</label><input id="kb" name="birthday" type="date" value="${esc(c.birthday||'')}"></div><div><label for="ka">Alergias / cuidados</label><input id="ka" name="allergy" value="${esc(c.allergy||'')}"></div></div>
+ <div class="grid2"><div><label for="kn">Nome</label><input id="kn" name="name" value="${esc(c.name)}" required></div><div><label for="kp">WhatsApp</label><input id="kp" name="phone" inputmode="tel" value="${esc(c.phone||'')}"></div><div><label for="kb">Aniversário</label><input id="kb" name="birthday" type="date" value="${esc(c.birthday||'')}"></div><div><label for="ka">Alergias / cuidados</label><input id="ka" name="allergy" aria-describedby="ka-h" value="${esc(c.allergy||'')}"><p class="mut sm" id="ka-h" style="margin:4px 0 0">Dado de saúde: registre só com autorização da cliente.</p></div></div>
  ${fs.length?`<h3 style="margin-top:18px">Ficha técnica</h3><div class="grid2">${fs.map((x,i)=>`<div><label for="kf${i}">${esc(x)}</label><input id="kf${i}" data-ficha="${esc(x)}" value="${esc(f[x]||'')}"></div>`).join('')}</div>`:''}
  <label for="ko">Observações</label><textarea id="ko" name="notes" style="min-height:70px">${esc(c.notes||'')}</textarea>
  <div class="row" style="margin-top:16px"><button class="btn pri">Salvar</button>${id&&c.phone?`<a class="btn" target="_blank" rel="noopener" href="${esc(wa(c.phone,'Oi '+String(c.name).split(' ')[0]+'! '))}">WhatsApp</a>`:''}${id?`<button type="button" class="btn" data-act="newappt" data-c="${esc(id)}">Agendar</button><span class="sp"></span><button type="button" class="btn ghost" data-act="cdel" data-id="${esc(id)}">Excluir</button>`:''}<button type="button" class="btn ghost" data-act="close">Fechar</button></div></form>
@@ -1012,7 +1234,7 @@ const findAcc=e=>vals('accounts',a=>a.email===String(e).trim().toLowerCase())[0]
 async function makeAcc(o,pw){const salt=rid(),id=rid();await put('accounts',id,{...o,email:o.email.trim().toLowerCase(),salt,hash:await hash(pw,salt),createdAt:Date.now()});return id}
 function uniqueSlug(n){let b=slugify(n),s=b,i=2;while(vals('salons',x=>x.slug===s).length)s=b+'-'+i++;return s}
 async function newSalon(name){const id=rid();await put('salons',id,{name,slug:uniqueSlug(name||'meu-espaco'),cats:[],services:[],hours:defHours(),slot:30,depositPct:0,products:[],approve:true,onlyClients:true,setup:false,plan:'teste',price:29.9,trialEnds:addD(TODAY(),7),createdAt:Date.now()});return id}
-async function ensureClient(s,acc){let c=vals('clients',x=>x.salonId===s.id&&x.accId===acc.id)[0];if(!c){c=vals('clients',x=>x.salonId===s.id&&digits(x.phone)&&digits(x.phone)===digits(acc.phone))[0];if(c)await patch('clients',c.id,{accId:acc.id,email:acc.email});else{const id=rid();await put('clients',id,{salonId:s.id,name:acc.name,phone:acc.phone||'',email:acc.email,birthday:acc.birthday||'',accId:acc.id,source:'página',createdAt:Date.now()});c={id}}}return c.id}
+async function ensureClient(s,acc){if(sb){await sbJoin(s);return(vals('clients',x=>x.salonId===s.id&&x.accId===acc.id)[0]||{}).id}let c=vals('clients',x=>x.salonId===s.id&&x.accId===acc.id)[0];if(!c){c=vals('clients',x=>x.salonId===s.id&&digits(x.phone)&&digits(x.phone)===digits(acc.phone))[0];if(c)await patch('clients',c.id,{accId:acc.id,email:acc.email});else{const id=rid();await put('clients',id,{salonId:s.id,name:acc.name,phone:acc.phone||'',email:acc.email,birthday:acc.birthday||'',accId:acc.id,source:'página',createdAt:Date.now()});c={id}}}return c.id}
 async function finishBooking(s){const b=UI.book;if(!b||!b.time)return;const acc=me();const sv=svcOf(s,b.svc);const cid=await ensureClient(s,acc);
  if(!freeSlots(s,b.date,sv.dur).includes(b.time)){toast('Esse horário acabou de ser ocupado. Escolha outro.');bookModal(s);return}
  const dep=Math.round(Number(sv.price)*Number(s.depositPct||0)/100);
@@ -1026,7 +1248,7 @@ document.addEventListener('click',async e=>{
  if(el.tagName==='INPUT'&&el.type==='checkbox'&&!['msgall','dep','setapprove','setonly'].includes(act))return;
  const s=curSalon();
  switch(act){
- case 'close':closeModal();break;
+ case 'close':UI.chId=null;closeModal();break;
  case 'tourstart':endWelcome();UI.tab='inicio';render();setTimeout(()=>tourGo(0),60);break;
  case 'tourno':endWelcome();toast('Quando quiser, o tour fica em Configurar');break;
  case 'tournext':tourGo(UI.tour+1);break;
@@ -1034,11 +1256,23 @@ document.addEventListener('click',async e=>{
  case 'tourend':tourEnd();break;
  case 'demo':mode='demo';seedLocal();render();break;
  case 'authtab':UI.authTab=v;render();break;
- case 'logout':tourEnd();document.getElementById('welcome')?.remove();sess=null;saveSess();closeModal();if(!location.hash.startsWith('#s-'))location.hash='';render();break;
+ case 'logout':if(sb){sb.auth.signOut().finally(async()=>{sbUser=null;await sbLoad();sbLive();render()})}tourEnd();document.getElementById('welcome')?.remove();sess=null;saveSess();closeModal();if(!location.hash.startsWith('#s-'))location.hash='';render();break;
  case 'tab':UI.tab=v;UI.animate=true;closeModal();render();scrollTo(0,0);break;
  case 'more':{const s2=curSalon();openModal(`<div class="row"><h2 class="sp">Mais</h2><button class="btn sm" data-act="close">Fechar</button></div><div class="morepanel"><button data-act="tab" data-v="vitrine">${ico('heart')}Glow</button><button data-act="tab" data-v="produtos">${ico('bag')}Produtos</button><button data-act="tab" data-v="config">${ico('gear')}Configurar</button><a href="#s-${esc(s2.slug)}">${ico('img')}Minha página</a><button data-act="logout">${ico('out')}Sair</button></div>`);break}
  case 'goto':{document.body.classList.remove('mopen');if(el.dataset.tab&&UI.authTab!==el.dataset.tab){UI.authTab=el.dataset.tab;render()}const t=document.getElementById(v);if(t)t.scrollIntoView({behavior:'smooth'});break}
- case 'burger':document.body.classList.toggle('mopen');break;
+ case 'burger':{const o=document.body.classList.toggle('mopen');el.setAttribute('aria-expanded',o);el.setAttribute('aria-label',o?'Fechar menu':'Abrir menu');break}
+ case 'skipto':{const t=$('#conteudo');if(t){t.focus();t.scrollIntoView()}break}
+ case 'ckok':{try{localStorage.setItem('velvet.ck','1')}catch(e){}document.querySelector('.ckbar')?.remove();break}
+ case 'delme':openModal(`<h2>Excluir minha conta</h2><p>Vamos apagar seu perfil, suas fotos, publicações e comentários. Seus atendimentos continuam no histórico do espaço, sem o seu login. Isso não pode ser desfeito.</p><div class="row" style="margin-top:16px;flex-wrap:wrap"><button class="btn" style="background:var(--bad);color:#fff;border-color:transparent" data-act="delmeok">Excluir de vez</button><button class="btn ghost" data-act="close">Cancelar</button></div>`);break;
+ case 'delmeok':{el.disabled=true;if(sb){const r=await fn('delete_me',{});if(r.error){el.disabled=false;toast(r.error);return}await sb.auth.signOut();sbUser=null}else{const m=me();if(m){vals('posts',x=>x.accId===m.id&&!x.bySalon).forEach(x=>del('posts',x.id));del('accounts',m.id)}}sess=null;saveSess();closeModal();if(sb){await sbLoad();sbLive()}toast('Conta excluída.');render();break}
+ case 'charge':{if(!sb){toast('Disponível na versão com servidor.');return}el.disabled=true;const r=await fn('charge',{salonId:id,method:v});el.disabled=false;if(r.error){toast(r.error);return}S.charges[r.id]={...r};delete S.charges[r.id].ok;delete S.charges[r.id].id;showCharge(r.id);break}
+ case 'chshow':showCharge(id);break;
+ case 'chback':UI.chId=null;chargeModal(id);break;
+ case 'chcheck':{el.disabled=true;const r=await fn('check',{chargeId:id});el.disabled=false;if(r.error){toast(r.error);return}if(r.status==='pago'){await sbLoad();showCharge(id);toast('Pagamento confirmado!')}else toast('Ainda não apareceu. Pix costuma cair em segundos.');break}
+ case 'copytxt':copy(v);break;
+ case 'paysub':chargeModal(id);break;
+ case 'subcsv':copy(subsCsv());break;
+ case 'notifon':{if('Notification' in window)Notification.requestPermission().then(p=>toast(p==='granted'?'Avisos ligados neste aparelho':'Avisos não permitidos no navegador'));break}
  case 'htab':UI.htStop=true;heroGo(+v);break;
  case 'myacc':{const m=me();openModal(`<h2>Minha conta Master</h2><form data-form="myacc"><label for="an">Nome</label><input id="an" name="name" required value="${esc(m.name)}"><label for="ae">E-mail de acesso</label><input id="ae" name="email" type="email" required value="${esc(m.email)}"><label for="ap">Nova senha (deixe em branco para manter)</label><input id="ap" name="pw" type="password" minlength="6" autocomplete="new-password"><div class="row" style="margin-top:16px"><button class="btn pri">Salvar</button><button type="button" class="btn" data-act="logout">Sair</button><button type="button" class="btn ghost" data-act="close">Fechar</button></div></form>`);break}
  case 'mtab':UI.mtab=v;UI.animate=true;render();break;
@@ -1049,7 +1283,7 @@ document.addEventListener('click',async e=>{
  case 'leadwa':{const l=S.leads[id];if(l&&(l.status||'novo')==='novo')setTimeout(()=>patch('leads',id,{status:'contato'}),300);break}
  case 'leadst':await patch('leads',id,{status:v});break;
  case 'leadnew':UI.leadSent=false;render();break;
- case 'resetpw':{const a=S.accounts[id];const pw=tempPass(),salt=rid();await put('accounts',id,{...a,salt,hash:await hash(pw,salt),mustChange:true});credModal(a,pw,S.salons[a.salonId]);break}
+ case 'resetpw':{if(sb){const a=S.accounts[id];const r=await fn('reset_pw',{uid:id});if(r.error){toast(r.error);return}credModal({name:a?.name||'',email:r.email},r.pw,S.salons[a?.salonId]||{});break}const a=S.accounts[id];const pw=tempPass(),salt=rid();await put('accounts',id,{...a,salt,hash:await hash(pw,salt),mustChange:true});credModal(a,pw,S.salons[a.salonId]);break}
  case 'csv':{const rows=[['nome','whatsapp','email','aniversario','espaco','criado em']].concat(vals('clients').map(c=>[c.name,c.phone,c.email||'',c.birthday||'',S.salons[c.salonId]?.name||'',new Date(c.createdAt||0).toLocaleDateString('pt-BR')]));copy(rows.map(r=>r.map(x=>'"'+String(x??'').replace(/"/g,'""')+'"').join(',')).join('\n'));break}
  case 'togcat':{const cats=[...(s.cats||[])];const k=el.dataset.k;let svs=[...(s.services||[])];if(cats.includes(k)){cats.splice(cats.indexOf(k),1)}else{cats.push(k);if(!svs.some(x=>x.cat===k))svs=svs.concat(svcFromCat(k))}await patch('salons',s.id,{cats,services:svs});break}
  case 'onb':UI.onb=Number(v);render();break;
@@ -1068,7 +1302,7 @@ document.addEventListener('click',async e=>{
  case 'msgall':UI.msgAll=el.checked;render();break;
  case 'log':setTimeout(()=>put('msgs',rid(),{salonId:s.id,clientId:el.dataset.c,type:el.dataset.t,date:TODAY(),at:Date.now()}),300);break;
  case 'post':postModal({...S.posts[id],id});break;
- case 'like':{const m=me(),x=S.posts[id];if(!m||!x){toast('Entre para curtir');return}const inModal=!!el.closest('#modal');let L=[...(x.likes||[])];L=L.includes(m.id)?L.filter(y=>y!==m.id):L.concat(m.id);await patch('posts',id,{likes:L});if(inModal)postModal({...S.posts[id],id});break}
+ case 'like':{const m=me(),x=S.posts[id];if(!m||!x){toast('Entre para curtir');return}const inModal=!!el.closest('#modal');if(sb){const r=await sb.rpc('toggle_like',{post_id:id});if(r.error){toast('Não consegui curtir');return}S.posts[id]={...S.posts[id],likes:r.data};render()}else{let L=[...(x.likes||[])];L=L.includes(m.id)?L.filter(y=>y!==m.id):L.concat(m.id);await patch('posts',id,{likes:L})}if(inModal)postModal({...S.posts[id],id});break}
  case 'papprove':await patch('posts',id,{status:'ok'});break;
  case 'pdel':{const x=S.posts[id],m=me();if(!x||!(canMod(x.salonId)||(m&&x.accId===m.id)))return;vals('comments',c=>c.postId===id).forEach(c=>del('comments',c.id));await del('posts',id);closeModal();toast('Publicação apagada');break}
  case 'cmdel':{const c=S.comments[id],m=me();if(!c||!(canMod(c.salonId)||(m&&c.accId===m.id)))return;await del('comments',id);postModal({...S.posts[el.dataset.p],id:el.dataset.p});break}
@@ -1111,7 +1345,7 @@ document.addEventListener('change',async e=>{
   if(act==='upav')await patch('salons',s.id,{avatar:url});
   else if(act==='upcover')await patch('salons',s.id,{cover:url});
   else{const cl=act==='clupload';
-   openModal(`<h2>Nova publicação no Glow</h2><img alt="" src="${esc(safeImg(url))}" style="width:100%;max-height:45vh;object-fit:cover;border-radius:16px"><form data-form="post" data-url="${esc(url)}" data-cl="${cl?1:0}"><label for="pcap">Legenda</label><input id="pcap" name="cap" maxlength="300" placeholder="Ex.: Volume brasileiro, amei!"><label for="psv">Procedimento</label><select id="psv" name="svc"><option value="">(não informar)</option>${(s.services||[]).map(v=>`<option>${esc(v.name)}</option>`).join('')}</select>${cl?'':'<p class="mut sm">Vai aparecer como publicação do espaço.</p>'}<div class="row" style="margin-top:14px"><button class="btn pri">Publicar</button><button type="button" class="btn ghost" data-act="close">Cancelar</button></div></form>`)}
+   openModal(`<h2>Nova publicação no Glow</h2><img alt="" src="${esc(safeImg(url))}" style="width:100%;max-height:45vh;object-fit:cover;border-radius:16px"><form data-form="post" data-url="${esc(url)}" data-cl="${cl?1:0}"><label for="pcap">Legenda</label><input id="pcap" name="cap" maxlength="300" placeholder="Ex.: Volume brasileiro, amei!"><label for="psv">Procedimento</label><select id="psv" name="svc"><option value="">(não informar)</option>${(s.services||[]).map(v=>`<option>${esc(v.name)}</option>`).join('')}</select>${cl?'':'<p class="mut sm">Vai aparecer como publicação do espaço.</p>'}<p class="mut sm">Ao publicar, você confirma que a foto é sua ou que tem autorização de quem aparece nela.</p><div class="row" style="margin-top:14px"><button class="btn pri">Publicar</button><button type="button" class="btn ghost" data-act="close">Cancelar</button></div></form>`)}
   el.value='';toast('Foto pronta')}
 });
 document.addEventListener('input',e=>{
@@ -1124,15 +1358,15 @@ document.addEventListener('input',e=>{
 document.addEventListener('submit',async e=>{
  const f=e.target;if(!f.dataset.form)return;e.preventDefault();const d=Object.fromEntries(new FormData(f));const s=curSalon();
  switch(f.dataset.form){
- case 'login':{const a=findAcc(d.email);if(!a||a.hash!==await hash(d.pw,a.salt)){toast('E-mail ou senha incorretos');return}sess={acc:a.id};saveSess();UI.tab='inicio';UI.onb=1;UI.animate=true;render();scrollTo(0,0);break}
+ case 'login':{if(sb){const r=await sb.auth.signInWithPassword({email:String(d.email).trim().toLowerCase(),password:d.pw});if(r.error){toast('E-mail ou senha incorretos');return}await sbAfterLogin(r.data.user);UI.tab='inicio';UI.onb=1;UI.animate=true;render();scrollTo(0,0);break}const a=findAcc(d.email);if(!a||a.hash!==await hash(d.pw,a.salt)){toast('E-mail ou senha incorretos');return}sess={acc:a.id};saveSess();UI.tab='inicio';UI.onb=1;UI.animate=true;render();scrollTo(0,0);break}
  case 'signup':{if(findAcc(d.email)){toast('Esse e-mail já tem conta. Use Entrar.');return}
   {const sid=await newSalon(d.name.split(' ')[0]+' Studio');const id=await makeAcc({role:'pro',email:d.email,name:d.name,phone:d.phone||'',salonId:sid},d.pw);await patch('salons',sid,{phone:d.phone||''});sess={acc:id}}
   saveSess();UI.onb=1;render();break}
- case 'myacc':{const m=me();const em=String(d.email).trim().toLowerCase();const other=findAcc(em);if(other&&other.id!==m.id){toast('Esse e-mail já é usado por outra conta');return}const up={...S.accounts[m.id],name:d.name,email:em};if(d.pw){if(String(d.pw).length<6){toast('Senha com pelo menos 6 caracteres');return}up.salt=rid();up.hash=await hash(d.pw,up.salt);up.mustChange=false}await put('accounts',m.id,up);closeModal();toast('Conta salva');break}
- case 'lead':{if(digits(d.phone).length<10){toast('Confira o WhatsApp com DDD');return}if(mode==='demo'&&!window.claude&&!window.__velvetSeed){const t=`Oi! Quero testar o Velvet 7 dias grátis 💖\nNome: ${d.name}\nEspaço: ${d.salon}\nWhatsApp: ${d.phone}${d.email?'\nE-mail: '+d.email:''}${d.city?'\nCidade: '+d.city:''}\nFaço: ${d.cat||''}`;{const u='https://wa.me/5511981358817?text='+encodeURIComponent(t);let w=null;try{w=window.open(u,'_blank')}catch(e){}if(!w)location.href=u}UI.leadSent=true;render();return}await put('leads',rid(),{name:d.name,salon:d.salon,phone:d.phone,email:String(d.email||'').trim().toLowerCase(),city:d.city||'',cat:d.cat||'',status:'novo',at:Date.now()});UI.leadSent=true;render();toast('Pedido enviado!');break}
- case 'newpass':{const m=me();const salt=rid();await put('accounts',m.id,{...S.accounts[m.id],salt,hash:await hash(d.pw,salt),mustChange:false});closeModal();toast('Senha criada!');render();break}
- case 'chpass':{if(String(d.pw).length<6){toast('Use pelo menos 6 caracteres');return}const p=actingPro();const salt=rid();await put('accounts',p.id,{...S.accounts[p.id],salt,hash:await hash(d.pw,salt)});toast('Senha trocada');break}
- case 'newpro':{if(findAcc(d.email)){toast('Esse e-mail já tem conta');return}const sid=await newSalon(d.salon);await patch('salons',sid,{name:d.salon,phone:d.phone||''});const pw=tempPass();const id=await makeAcc({role:'pro',email:d.email,name:d.name,phone:d.phone||'',salonId:sid,mustChange:true},pw);if(f.dataset.lead&&S.leads[f.dataset.lead])await patch('leads',f.dataset.lead,{status:'convertido',salonId:sid});credModal({...S.accounts[id]},pw,S.salons[sid]);break}
+ case 'myacc':{if(sb){const m=me();await patch('accounts',m.id,{name:d.name});const em=String(d.email).trim().toLowerCase();if(em&&em!==sbUser.email){const r=await sb.auth.updateUser({email:em});toast(r.error?'Não consegui trocar o e-mail: '+r.error.message:'Enviamos uma confirmação para o novo e-mail.')}if(d.pw){if(String(d.pw).length<6){toast('Senha com pelo menos 6 caracteres');return}const r=await sb.auth.updateUser({password:d.pw});if(r.error){toast('Não consegui trocar a senha: '+r.error.message);return}}closeModal();toast('Conta salva');break}const m=me();const em=String(d.email).trim().toLowerCase();const other=findAcc(em);if(other&&other.id!==m.id){toast('Esse e-mail já é usado por outra conta');return}const up={...S.accounts[m.id],name:d.name,email:em};if(d.pw){if(String(d.pw).length<6){toast('Senha com pelo menos 6 caracteres');return}up.salt=rid();up.hash=await hash(d.pw,up.salt);up.mustChange=false}await put('accounts',m.id,up);closeModal();toast('Conta salva');break}
+ case 'lead':{if(digits(d.phone).length<10){toast('Confira o WhatsApp com DDD');return}if(mode==='demo'&&!window.claude&&!window.__velvetSeed){const t=`Oi! Quero testar o Velvet 7 dias grátis 💖\nNome: ${d.name}\nEspaço: ${d.salon}\nWhatsApp: ${d.phone}${d.email?'\nE-mail: '+d.email:''}${d.city?'\nCidade: '+d.city:''}\nFaço: ${d.cat||''}`;{const u='https://wa.me/5511981358817?text='+encodeURIComponent(t);let w=null;try{w=window.open(u,'_blank')}catch(e){}if(!w)location.href=u}UI.leadSent=true;render();return}await put('leads',rid(),{name:d.name,salon:d.salon,phone:d.phone,email:String(d.email||'').trim().toLowerCase(),city:d.city||'',cat:d.cat||'',status:'novo',at:Date.now(),consentAt:Date.now()});UI.leadSent=true;render();toast('Pedido enviado!');break}
+ case 'newpass':{if(sb){const r=await sb.auth.updateUser({password:d.pw});if(r.error){toast('Não consegui salvar: '+r.error.message);return}await patch('accounts',me().id,{mustChange:false});closeModal();toast('Senha criada!');render();break}const m=me();const salt=rid();await put('accounts',m.id,{...S.accounts[m.id],salt,hash:await hash(d.pw,salt),mustChange:false});closeModal();toast('Senha criada!');render();break}
+ case 'chpass':{if(String(d.pw).length<6){toast('Use pelo menos 6 caracteres');return}if(sb){if(actingPro().id!==sess.acc){toast('Para trocar a senha dela, use "Nova senha" na lista de lojas.');return}const r=await sb.auth.updateUser({password:d.pw});toast(r.error?'Não consegui trocar: '+r.error.message:'Senha trocada');f.reset();break}const p=actingPro();const salt=rid();await put('accounts',p.id,{...S.accounts[p.id],salt,hash:await hash(d.pw,salt)});toast('Senha trocada');break}
+ case 'newpro':{if(sb){const b=f.querySelector('button');if(b)b.disabled=true;const r=await fn('create_pro',{email:d.email,name:d.name,salon:d.salon,phone:d.phone||'',lead:f.dataset.lead||''});if(b)b.disabled=false;if(r.error){toast(r.error);return}await sbLoad();credModal({name:d.name,email:r.email},r.pw,S.salons[r.salonId]||{name:d.salon});break}if(findAcc(d.email)){toast('Esse e-mail já tem conta');return}const sid=await newSalon(d.salon);await patch('salons',sid,{name:d.salon,phone:d.phone||''});const pw=tempPass();const id=await makeAcc({role:'pro',email:d.email,name:d.name,phone:d.phone||'',salonId:sid,mustChange:true},pw);if(f.dataset.lead&&S.leads[f.dataset.lead])await patch('leads',f.dataset.lead,{status:'convertido',salonId:sid});credModal({...S.accounts[id]},pw,S.salons[sid]);break}
  case 'onbprofile':await patch('salons',s.id,{name:d.name,phone:d.phone,city:d.city,pix:d.pix,setup:true});UI.tab='inicio';toast('Seu painel está pronto!');break;
  case 'profile':await patch('salons',s.id,{name:d.name,phone:d.phone,city:d.city,insta:d.insta,bio:d.bio,pix:d.pix,depositPct:Math.max(0,Math.min(100,Number(d.depositPct)||0)),approve:!!d.approve});toast('Perfil salvo');break;
  case 'appt':{let cid=d.client;if(cid==='__new'){if(!d.cname){toast('Digite o nome da cliente');return}cid=rid();await put('clients',cid,{salonId:s.id,name:d.cname,phone:d.cphone||'',source:'manual',createdAt:Date.now()})}
@@ -1146,8 +1380,8 @@ document.addEventListener('submit',async e=>{
  case 'editprof':{const m=me();const fl=f.querySelector('[name=avatarfile]').files[0];let av=m.avatar||'';if(fl){try{av=await compress(fl,400)}catch(err){}}await put('accounts',m.id,{...S.accounts[m.id],name:d.name,handle:slugify(d.handle||'').replace(/-/g,'.'),bio:d.bio||'',phone:d.phone||'',avatar:av});closeModal();toast('Perfil salvo');break}
  case 'subcfg':await patch('salons',f.dataset.id,{price:Number(d.price)||0,dueDate:d.dueDate||'',trialEnds:d.trialEnds||''});toast('Dados salvos');subModal(f.dataset.id);break;
  case 'pay':{const id=f.dataset.id,x=S.salons[id];await put('payments',rid(),{salonId:id,amount:Number(d.amount)||0,date:d.date,method:d.method,at:Date.now()});const baseD=x.dueDate&&diffD(x.dueDate,d.date)<45?x.dueDate:d.date;await patch('salons',id,{plan:'ativo',dueDate:addMonth(baseD)});toast('Pagamento registrado');subModal(id);break}
- case 'clogin':{const a=findAcc(d.email);if(!a||a.hash!==await hash(d.pw,a.salt)){toast('E-mail ou senha incorretos');return}sess={acc:a.id};saveSess();if(a.role==='client')await ensureClient(s,{...a,id:a.id});UI.ctab='inicio';closeModal();render();break}
- case 'csignup':{if(findAcc(d.email)){toast('Esse e-mail já tem conta. Use Entrar.');return}const fl=f.querySelector('[name=avatarfile]').files[0];let av='';if(fl){try{av=await compress(fl,400)}catch(err){}}const id=await makeAcc({role:'client',email:d.email,name:d.name,handle:slugify(d.handle||d.name).replace(/-/g,'.'),phone:d.phone,birthday:d.birthday||'',avatar:av,bio:''},d.pw);sess={acc:id};saveSess();await ensureClient(s,{...S.accounts[id],id});UI.ctab='inicio';closeModal();toast('Conta criada! Bem-vinda 💖');render();break}
+ case 'clogin':{if(sb){const r=await sb.auth.signInWithPassword({email:String(d.email).trim().toLowerCase(),password:d.pw});if(r.error){toast('E-mail ou senha incorretos');return}await sbAfterLogin(r.data.user);await sbJoin(s);UI.ctab='inicio';closeModal();render();break}const a=findAcc(d.email);if(!a||a.hash!==await hash(d.pw,a.salt)){toast('E-mail ou senha incorretos');return}sess={acc:a.id};saveSess();if(a.role==='client')await ensureClient(s,{...a,id:a.id});UI.ctab='inicio';closeModal();render();break}
+ case 'csignup':{if(sb){const em=String(d.email).trim().toLowerCase();const r=await sb.auth.signUp({email:em,password:d.pw});if(r.error){toast(/registered|already/i.test(r.error.message)?'Esse e-mail já tem conta. Use Entrar.':'Não consegui criar a conta: '+r.error.message);return}if(!r.data.session){closeModal();toast('Enviamos um link para o seu e-mail. Confirme e depois entre.');return}sbUser=r.data.user;sess={acc:r.data.user.id};saveSess();const fl=f.querySelector('[name=avatarfile]').files[0];let av='';if(fl){try{av=await compress(fl,400)}catch(err){}}await put('accounts',sess.acc,{termsAt:Date.now(),role:'client',name:d.name,handle:slugify(d.handle||d.name).replace(/-/g,'.'),phone:d.phone,birthday:d.birthday||'',email:em,avatar:av,bio:'',createdAt:Date.now()});await sbLoad();sbLive();await sbJoin(s);UI.ctab='inicio';closeModal();toast('Conta criada! Bem-vinda 💖');render();break}if(findAcc(d.email)){toast('Esse e-mail já tem conta. Use Entrar.');return}const fl=f.querySelector('[name=avatarfile]').files[0];let av='';if(fl){try{av=await compress(fl,400)}catch(err){}}const id=await makeAcc({role:'client',email:d.email,name:d.name,handle:slugify(d.handle||d.name).replace(/-/g,'.'),phone:d.phone,birthday:d.birthday||'',avatar:av,bio:''},d.pw);sess={acc:id};saveSess();await ensureClient(s,{...S.accounts[id],id});UI.ctab='inicio';closeModal();toast('Conta criada! Bem-vinda 💖');render();break}
  }
 });
 window.addEventListener('hashchange',()=>{closeModal();document.body.classList.remove('mopen','pubsc');UI.animate=true;render();scrollTo(0,0)});
@@ -1194,6 +1428,10 @@ async function seedLocal(){const H=(pw,salt)=>hash(pw,salt);H.master=true;const 
 /* ---------- início ---------- */
 (async()=>{
  const slowT=setTimeout(()=>{slow=true;render()},10000);
+ if(SBCFG){try{const mod=window.__sbMod||window.supabase||await import('https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2/+esm');sb=mod.createClient(SBCFG.url,SBCFG.key,{auth:{persistSession:true,autoRefreshToken:true}});
+  const{data:{session}}=await sb.auth.getSession();if(session){sbUser=session.user;let st=null;try{st=JSON.parse(localStorage.getItem('volta.s')||'null')}catch(e){}sess={acc:session.user.id,as:st&&st.acc===session.user.id?st.as:null}}else sess=null;
+  await sbLoad();if(sbUser&&!S.accounts[sbUser.id])await sbEnsureAcc();clearTimeout(slowT);mode='live';render();sbLive();
+  sb.auth.onAuthStateChange((ev,se)=>{if(ev==='SIGNED_OUT'){sbUser=null;sess=null}else if(se&&ev==='USER_UPDATED')sbUser=se.user});return}catch(e){console.error(e);sb=null}}
  const c=window.claude;
  if(!c||!c.use){clearTimeout(slowT);mode='demo';if(window.__velvetSeed)await seedLocal();else render();return}
  try{db=await c.use('db')}catch(e){db=null}
@@ -1205,6 +1443,7 @@ async function seedLocal(){const H=(pw,salt)=>hash(pw,salt);H.master=true;const 
  COLS.forEach(col=>{try{db.collection(col).onSnapshot(snap=>{const o={};snap.docs.forEach(d=>{o[d.id]=clone(d.data())});S[col]=o;got.add(col);if(mode==='loading'&&got.size===COLS.length){clearTimeout(slowT);mode='live'}if(mode!=='loading'){const a=document.activeElement;if(a&&(a.matches('input,textarea,select'))&&!a.closest('#modal')&&['cq','mq','mtxt'].includes(a.id))return;if(!$('#modal').innerHTML||!a||!a.closest('#modal'))render()}},err=>{console.error(col,err);got.add(col);if(mode==='loading'&&got.size===COLS.length){clearTimeout(slowT);mode='live';render()}})}catch(e){console.error(e);got.add(col)}});
 })();
 render();
+document.body.insertAdjacentHTML('beforeend',cookieBar());
 }
 </script>
 </body>
